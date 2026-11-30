@@ -5,3 +5,5 @@ dist/
 old-wix-site/
 src/scripts/
 anaconda_projects/
+public/images/remote/
+.claude/
