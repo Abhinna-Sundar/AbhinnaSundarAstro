@@ -19,6 +19,8 @@ const stats = [
 ---
 <Layout>
 <div class="wrap">
+  {profile.quote && <blockquote class="quote quote-top"><q>{profile.quote}</q><cite>— {profile.quote_source}</cite></blockquote>}
+
   <section class="hero">
     <div>
       <p class="eyebrow" set:html={linkify(profile.position)} />
@@ -36,11 +38,8 @@ const stats = [
     <div class="portrait">
       <div class="ring"></div>
       {hasPhoto ? <img src={url(profile.photo)} alt={`Portrait of ${profile.name}`} /> : <div class="ph">Add your photo at<br/>public/images/me.jpg</div>}
-      <div class="disk"></div>
     </div>
   </section>
-
-  {profile.quote && <blockquote class="quote"><q>{profile.quote}</q><cite>— {profile.quote_source}</cite></blockquote>}
 
   <h2 class="sec">The sky over {profile.location.name} <span class="eyebrow">live</span></h2>
   <Sky />

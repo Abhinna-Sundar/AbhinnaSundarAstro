@@ -25,3 +25,18 @@
   credit: "ESA/Gaia/DPAC (CC BY-SA 3.0 IGO)"
   page: "https://eso.org/public/images/ESA_Gaia_DR2_AllSky_Brightness_Colour_black_bg_8k"
   alt: "Gaia's all-sky map of the Milky Way"
+- id: vfts682
+  url: "https://cdn.eso.org/images/screen/eso1117a.jpg"
+  credit: "ESO/M.-R. Cioni/VISTA Magellanic Cloud survey. Acknowledgment: Cambridge Astronomical Survey Unit (CC BY 4.0)"
+  page: "https://www.eso.org/public/images/eso1117a/"
+  alt: "The very massive star VFTS 682 in the Large Magellanic Cloud"
+- id: helix
+  url: "https://cdn.eso.org/images/screen/eso0907a.jpg"
+  credit: "ESO (CC BY 4.0)"
+  page: "https://www.eso.org/public/images/eso0907a/"
+  alt: "The Helix planetary nebula"
+- id: lagoon-vst
+  url: "https://cdn.eso.org/images/screen/eso1403a.jpg"
+  credit: "ESO/VPHAS+ team (CC BY 4.0)"
+  page: "https://www.eso.org/public/images/eso1403a/"
+  alt: "VST image of the Lagoon Nebula"

@@ -2,48 +2,102 @@
 import Layout from '../layouts/Layout.astro';
 import Pic from '../components/Pic.astro';
 import IconLink from '../components/IconLink.astro';
-import { research, pubs, manualPapers, profile, linkify } from '../lib/data.js';
+import { research, pubs, manualPapers, profile, linkify, load } from '../lib/data.js';
 const st = { live: 'st-live', writing: 'st-wr', done: 'st-done' };
 const published = pubs.papers.filter(p => p.status === 'published');
 const other = pubs.papers.filter(p => p.status !== 'published' && p.status !== 'prep' && p.status !== 'forthcoming');
 const scixSearch = t => 'https://scixplorer.org/search?q=' + encodeURIComponent(`title:"${t}"`);
 const scix = profile.links.find(l => l.icon === 'scixplorer.org');
+
+// ── Topic grid: papers are linked to topics by a piece of their title ──
+const topics = load('research-topics.yaml').topics;
+const matchesOf = t => [...new Set([...(t.papers || []), ...[t.bands, t.surveys, t.objects].flat().filter(o => o && typeof o === 'object').flatMap(o => o.papers || [])])];
+const pool = [...pubs.papers, ...manualPapers];
+const hits = (list, title) => (list || []).some(m => title.toLowerCase().includes(m.toLowerCase()));
+// count = number of distinct works (a preprint and its accepted version count once)
+const countOf = list => (list || []).filter(m => pool.some(p => hits([m], p.title))).length;
+for (const t of topics) {
+  t.matches = matchesOf(t);
+  t.count = countOf(t.matches);
+  [t.bands, t.surveys, t.objects].flat().forEach(o => { if (o && typeof o === 'object') o.count = countOf(o.papers); });
+}
+const maxSurvey = Math.max(...topics.find(t => t.surveys).surveys.map(s => s.count));
+// coloured topic tags for the publication lists
+const topicTags = title => topics.filter(t => hits(t.matches, title));
 ---
 <Layout title="Research" current="research">
 <section><div class="wrap">
   <Pic ref={research.hero_image} class="banner" />
   <div class="page-head">
-    <p class="eyebrow">Research</p>
-    <h1>{research.title}</h1>
-    <p set:html={linkify(research.intro)} />
+    <h1>Research</h1>
   </div>
-  <div class="grid">
-    {research.projects.map(p => (
-      <div class="card">
-        {p.image && <Pic ref={p.image} />}
-        <span class={`status ${st[p.status]}`}>{p.label}</span>
-        <h3>{p.title}</h3><p set:html={linkify(p.text)} />
-        <div class="tags">{p.tags.map(t => <span class="tag">{t}</span>)}</div>
-      </div>))}
+  <div class="topics" id="topics">
+    {topics.map(t => (
+      <article class={`topic card tc-${t.id}`} id={`topic-${t.id}`}>
+        <button class="topic-head" type="button" aria-expanded="false" aria-controls={`tb-${t.id}`}>
+          {t.image && <Pic ref={t.image} />}
+          {t.bands && (
+            <div class="em" aria-hidden="true">
+              <div class="em-strip">{['Gamma','X-ray','UV','Optical','Infrared','Radio'].map(n => {
+                const b = t.bands.find(x => x.name === n);
+                return <span class={`em-seg em-${n.toLowerCase().replace('-','')} ${b ? 'on' : ''}`}><b>{n}</b>{b && <i>{b.count}</i>}</span>;
+              })}</div>
+              <div class="em-wave"></div>
+            </div>)}
+          {t.surveys && (
+            <div class="bars mini" aria-hidden="true">
+              {t.surveys.map(s => <div class="bar-row"><span class="bl">{s.name}</span><span class="bt"><span class="bf" style={`width:${s.count / maxSurvey * 100}%`}></span></span><span class="bv mono">{s.count}</span></div>)}
+            </div>)}
+          <span class="eyebrow"><i class="tdot"></i>{t.kicker}</span>
+          <h3>{t.title}</h3>
+          <span class="tags">{(t.objects || t.bands || t.surveys).map(o => <span class="tag">{typeof o === 'string' ? o : o.name}</span>)}</span>
+          <span class="topic-foot">
+            <span class="count"><b>{t.count}</b> {t.count === 1 ? 'paper' : 'papers'}</span>
+            <span class="more"><span class="lbl-open">Explore</span><span class="lbl-close">Close</span> <span class="chev">↓</span></span>
+          </span>
+        </button>
+        <div class="topic-body" id={`tb-${t.id}`} hidden>
+          <p class="tp-sum" set:html={linkify(t.summary)} />
+          {t.work && t.work.map(w => (
+            <div class="tp-item"><span class={`status ${st[w.status]}`}>{w.status === 'live' ? 'ongoing' : w.status === 'writing' ? 'paper in writing' : 'done'}</span><h4>{w.title}</h4><p set:html={linkify(w.text)} /></div>))}
+          {t.bands && t.bands.map(b => (
+            <div class="tp-item tp-row"><span class={`status em-tag em-${b.name.toLowerCase().replace('-','')}`}>{b.name}</span><div><h4>{b.instruments}</h4></div><span class="n mono">{b.count}</span></div>))}
+          {t.objects && typeof t.objects[0] === 'object' && t.objects.map(o => (
+            <div class="tp-item tp-row"><div><h4>{o.name}</h4>{o.note && <p>{o.note}</p>}</div><span class="n mono">{o.count || '–'}</span></div>))}
+          {t.surveys && t.surveys.map(s => (
+            <div class="tp-item tp-row"><div><h4>{s.name}</h4><p>{s.about}</p></div><span class="n mono">{s.count}</span></div>))}
+          <p class="tp-hint">Papers on this topic carry a <span class={`ttag tc-${t.id}`}><i></i>{t.short}</span> tag in the publication list below.</p>
+        </div>
+      </article>))}
   </div>
+
+  <script>
+    const grid = document.getElementById('topics');
+    grid.querySelectorAll('.topic-head').forEach(btn => btn.addEventListener('click', () => {
+      const open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      document.getElementById(btn.getAttribute('aria-controls')).hidden = open;
+      btn.closest('.topic').classList.toggle('is-open', !open);
+    }));
+  </script>
 
   <h2 class="sec">Publications <span class="eyebrow">refereed · {pubs.citations} citations · h-index {pubs.h_index}</span></h2>
   <div class="iconlinks" style="margin:-4px 0 16px"><IconLink label="All my papers on SciX" href={scix.url} icon="scixplorer.org" /></div>
   <ul class="pubs">
     {published.map(p => (
       <li><span class="yr">{p.year}</span>
-        <div><div class="t"><a href={p.url} target="_blank" rel="noopener">{p.title} ↗</a>{p.first && <span class="first">1st author</span>}</div><div class="a">{p.authors} · <i>{p.pub}</i></div></div>
+        <div><div class="t"><a href={p.url} target="_blank" rel="noopener">{p.title} ↗</a>{p.first && <span class="first">1st author</span>}</div><div class="a">{p.authors} · <i>{p.pub}</i></div><span class="ttags">{topicTags(p.title).map(t => <span class={`ttag tc-${t.id}`}><i></i>{t.short}</span>)}</span></div>
         <span class="cit">{p.citations != null ? `${p.citations} cit.` : ''}</span></li>))}
   </ul>
   {other.length > 0 && <>
     <h2 class="sec">Proceedings &amp; preprints</h2>
-    <ul class="pubs">{other.map(p => <li><span class="yr">{p.year}</span><div><div class="t"><a href={p.url} target="_blank" rel="noopener">{p.title} ↗</a></div><div class="a">{p.authors} · <i>{p.pub}</i></div></div><span class="cit">{p.citations ? `${p.citations} cit.` : ''}</span></li>)}</ul>
+    <ul class="pubs">{other.map(p => <li><span class="yr">{p.year}</span><div><div class="t"><a href={p.url} target="_blank" rel="noopener">{p.title} ↗</a></div><div class="a">{p.authors} · <i>{p.pub}</i></div><span class="ttags">{topicTags(p.title).map(t => <span class={`ttag tc-${t.id}`}><i></i>{t.short}</span>)}</span></div><span class="cit">{p.citations ? `${p.citations} cit.` : ''}</span></li>)}</ul>
   </>}
   <p class="note">Source: {pubs.source}. Last updated {pubs.updated}. The list refreshes every week.</p>
 
   <h2 class="sec">Submitted &amp; in preparation</h2>
   <ul class="pubs">
-    {manualPapers.map(p => <li><span class="yr">{p.year}</span><div><div class="t">{p.title}{p.first && <span class="first">1st author</span>}</div><div class="a">{p.authors} · <i>{p.pub}</i></div></div><span></span></li>)}
+    {manualPapers.map(p => <li><span class="yr">{p.year}</span><div><div class="t">{p.title}{p.first && <span class="first">1st author</span>}</div><div class="a">{p.authors} · <i>{p.pub}</i></div><span class="ttags">{topicTags(p.title).map(t => <span class={`ttag tc-${t.id}`}><i></i>{t.short}</span>)}</span></div><span></span></li>)}
   </ul>
 </div></section>
 </Layout>

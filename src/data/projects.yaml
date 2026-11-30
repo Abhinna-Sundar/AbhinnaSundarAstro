@@ -29,7 +29,24 @@ cases:
 toolkit:
   - { title: "Programming", tags: [Python, numpy, scipy, pandas, matplotlib, astropy, scikit-learn, "C / C++", SQL, ADQL, LaTeX] }
   - { title: "Data sources", tags: [SDSS-V, 4MOST, Gaia, VST-STEP, AstroSat, HST proposal] }
-business: >-
-  Hector Technology Business School, KIT: data analytics & information systems (2024),
-  communication & negotiation (2025), finance (2025), markets incl. data science (2025),
-  operations with a BOSCH site visit (2026).
+# Hector Technology Business School (KIT): MBA Fundamentals Program for Doctoral Researchers.
+# Unit names as on https://www.hectorschool.kit.edu/mba-units.php
+# status: done | upcoming. When a unit is finished, change "upcoming" to "done".
+business:
+  title: "MBA Fundamentals Program for Doctoral Researchers"
+  school: "Hector Technology Business School, KIT"
+  intro: >-
+    Alongside my PhD, I am completing the MBA Fundamentals Program at the Hector
+    Technology Business School (KIT) as a Hector Fellow Academy Young Scientist.
+    The programme gives doctoral researchers a grounding in business
+    administration, from data analytics and finance to operations, strategy and leadership.
+  total: 6            # units in the programme (18 ECTS)
+  ects: 18
+  url: "https://www.hectorschool.kit.edu/mba-units.php"
+  units:
+    - { year: "2024", status: done, name: "Information & Data Analytics", text: "Built descriptive, predictive and prescriptive analytics in Python, and designed information systems around the people who use them.", tags: [analytics, Python, information systems] }
+    - { year: "2025", status: done, name: "Communication", text: "Negotiation, leadership, conflict and intercultural management, practised in role-plays, simulations and game theory.", tags: [negotiation, leadership] }
+    - { year: "2025", status: done, name: "Values", text: "Financial accounting, corporate finance and business ethics: reading financial statements and evaluating investments.", tags: [finance, accounting] }
+    - { year: "2025", status: done, name: "Markets", text: "Marketing across product, pricing and sales, business strategy, and decision analysis with game theory.", tags: [strategy, marketing] }
+    - { year: "2026", status: done, name: "Operations", text: "Supply chain management, production and logistics with mathematical optimisation, including a site visit to BOSCH.", tags: [supply chain, optimisation] }
+    - { year: "Mar 2027", status: upcoming, name: "People", text: "Human resource management and leadership, behavioural economics, and management accounting for budgeting and planning.", tags: [HR, leadership, budgeting] }
