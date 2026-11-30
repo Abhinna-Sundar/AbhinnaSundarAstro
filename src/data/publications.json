@@ -28,17 +28,6 @@
    "citations": 0
   },
   {
-   "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
-   "authors": "SDSS Collaboration, et al.",
-   "first": false,
-   "year": 2026,
-   "pub": "arXiv e-prints, arXiv:2607.26149",
-   "status": "preprint",
-   "bibcode": "2026arXiv260726149S",
-   "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
-   "citations": 12
-  },
-  {
    "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
    "authors": "SDSS Collaboration, et al.",
    "first": false,
@@ -48,6 +37,17 @@
    "bibcode": "2026ApJS..285....9S",
    "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
    "citations": 129
+  },
+  {
+   "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
+   "authors": "SDSS Collaboration, et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "arXiv e-prints, arXiv:2607.26149",
+   "status": "preprint",
+   "bibcode": "2026arXiv260726149S",
+   "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
+   "citations": 12
   },
   {
    "title": "From Astronomy to Astrology: Testing the Illusion of Zodiac-Based Personality Prediction with Machine Learning",
