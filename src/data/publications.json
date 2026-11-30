@@ -1,7 +1,7 @@
 {
  "source": "SciX / NASA ADS",
- "updated": "2026-11-26",
- "citations": 159,
+ "updated": "2026-11-30",
+ "citations": 166,
  "h_index": 4,
  "refereed": 5,
  "papers": [
@@ -36,7 +36,7 @@
    "status": "preprint",
    "bibcode": "2026arXiv260726149S",
    "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
-   "citations": 10
+   "citations": 12
   },
   {
    "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
@@ -47,7 +47,7 @@
    "status": "published",
    "bibcode": "2026ApJS..285....9S",
    "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
-   "citations": 124
+   "citations": 129
   },
   {
    "title": "From Astronomy to Astrology: Testing the Illusion of Zodiac-Based Personality Prediction with Machine Learning",
@@ -83,17 +83,6 @@
    "citations": 0
   },
   {
-   "title": "AstroSat observations of interacting galaxies NGC 7469 and IC 5283",
-   "authors": "Samantaray, A. S., et al.",
-   "first": true,
-   "year": 2024,
-   "pub": "Astronomy and Astrophysics, 686, A241",
-   "status": "published",
-   "bibcode": "2024A&A...686A.241S",
-   "url": "https://scixplorer.org/abs/2024A%26A...686A.241S/abstract",
-   "citations": 2
-  },
-  {
    "title": "VizieR Online Data Catalog: Variable stars in the NIR in nearby galaxies. I. (Bhardwaj+, 2024)",
    "authors": "Bhardwaj, A., … incl. Samantaray, A.S., et al.",
    "first": false,
@@ -103,6 +92,17 @@
    "bibcode": "2024yCat..51670247B",
    "url": "https://scixplorer.org/abs/2024yCat..51670247B/abstract",
    "citations": 0
+  },
+  {
+   "title": "AstroSat observations of interacting galaxies NGC 7469 and IC 5283",
+   "authors": "Samantaray, A. S., et al.",
+   "first": true,
+   "year": 2024,
+   "pub": "Astronomy and Astrophysics, 686, A241",
+   "status": "published",
+   "bibcode": "2024A&A...686A.241S",
+   "url": "https://scixplorer.org/abs/2024A%26A...686A.241S/abstract",
+   "citations": 2
   },
   {
    "title": "Stellar Variability and Distance Indicators in the Near-infrared in Nearby Galaxies. I. RR Lyrae and Anomalous Cepheids in Draco Dwarf Spheroidal",
@@ -116,17 +116,6 @@
    "citations": 16
   },
   {
-   "title": "VizieR Online Data Catalog: AstroSat photometry of NGC 7469/IC 5283 SFRs (Samantaray+, 2024)",
-   "authors": "Samantaray, A. S., et al.",
-   "first": true,
-   "year": 2024,
-   "pub": "VizieR Online Data Catalog, 368, J/A+A/686/A241",
-   "status": "other",
-   "bibcode": "2024yCat..36860241S",
-   "url": "https://scixplorer.org/abs/2024yCat..36860241S/abstract",
-   "citations": 0
-  },
-  {
    "title": "Solar Flare Catalogue from 3 Years of Chandrayaan-2 XSM Observations",
    "authors": "Valluvan, Aravind Bharathi, … incl. Samantaray, A.S., et al.",
    "first": false,
@@ -136,6 +125,17 @@
    "bibcode": "2024SoPh..299....8V",
    "url": "https://scixplorer.org/abs/2024SoPh..299....8V/abstract",
    "citations": 7
+  },
+  {
+   "title": "VizieR Online Data Catalog: AstroSat photometry of NGC 7469/IC 5283 SFRs (Samantaray+, 2024)",
+   "authors": "Samantaray, A. S., et al.",
+   "first": true,
+   "year": 2024,
+   "pub": "VizieR Online Data Catalog, 368, J/A+A/686/A241",
+   "status": "other",
+   "bibcode": "2024yCat..36860241S",
+   "url": "https://scixplorer.org/abs/2024yCat..36860241S/abstract",
+   "citations": 0
   },
   {
    "title": "Star formation in NGC 7469/IC 5283 interacting galaxies",
