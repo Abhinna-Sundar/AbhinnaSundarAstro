@@ -17,7 +17,7 @@ topics:
     bands:
       - { name: "X-ray",     instruments: "Chandrayaan-2 XSM",                      papers: ["Solar Flare Catalogue"] }
       - { name: "UV",        instruments: "AstroSat UVIT",                          papers: ["AstroSat observations of interacting", "AstroSat photometry", "Star formation in NGC 7469"] }
-      - { name: "Optical",   instruments: "VST–STEP, SDSS-V BOSS & LVM, 4MOST",      papers: ["NGC 330", "Be content in young star clusters", "Be star content in the Magellanic Clouds", "He II emission-line stars", "New O2 stars", "Lagoon Nebula", "Be Stars in the Small Magellanic Cloud", "Spectroscopic classification of transients"] }
+      - { name: "Optical",   instruments: "VST–STEP, SDSS-V BOSS & LVM, 4MOST",      papers: ["NGC 330", "Be content in young star clusters", "Be star content in the Magellanic Clouds", "He II emission-line stars", "New O2 stars", "65,000 OB Stars", "Lagoon Nebula", "Be Stars in the Small Magellanic Cloud", "Spectroscopic classification of transients"] }
       - { name: "Infrared",  instruments: "NIR photometry, APOGEE, IR excess",      papers: ["Stellar Variability and Distance Indicators", "Variable stars in the NIR", "APOGEE", "Be phenomenon in Galactic"] }
 
   - id: massive
@@ -30,13 +30,13 @@ topics:
       build a circumstellar decretion disk and show Balmer emission. I study how
       metallicity, environment and rotation shape them across the Milky Way and the
       Magellanic Clouds.
-    objects: ["Be stars", "O2 stars", "He II emission-line stars", "OB binaries"]
+    objects: ["Be stars", "Galactic OB stars", "O2 stars", "He II emission-line stars", "OB binaries"]
     work:
       - { title: "VST–STEP photometry of the SMC", status: writing, text: "Be-star content of young clusters and the field in the Small Magellanic Cloud, including the young massive cluster NGC 330." }
       - { title: "Be stars in SDSS-V spectra", status: live, text: "Finding and characterising Be stars in the LMC and SMC with BOSS, APOGEE and LVM spectroscopy." }
       - { title: "4MOST 1001 Magellanic Clouds", status: live, text: "First spectra of Be stars and emission-line objects, including three new He II emission-line stars." }
       - { title: "Be stars in Gaia-identified clusters", status: writing, text: "28 Gaia clusters searched for Be stars using colour and infrared excesses." }
-    papers: ["New O2 stars", "Be Stars in the Small Magellanic Cloud", "Be content in young star clusters", "NGC 330", "Be phenomenon in Galactic", "He II emission-line stars", "Be star content in the Magellanic Clouds", "Be in the Clouds"]
+    papers: ["65,000 OB Stars", "New O2 stars", "Be Stars in the Small Magellanic Cloud", "Be content in young star clusters", "NGC 330", "Be phenomenon in Galactic", "He II emission-line stars", "Be star content in the Magellanic Clouds", "Be in the Clouds"]
 
   - id: populations
     short: "Stellar pops"          # label of the coloured tag in the publication list
@@ -65,9 +65,9 @@ topics:
       SDSS-V data releases, published catalogues on VizieR and the solar flare
       catalogue, and work inside the 4MOST, VST–STEP and Gaia data.
     surveys:
-      - { name: "SDSS-V", about: "Data releases DR19 & DR20; BOSS, APOGEE and LVM spectra.",            papers: ["Nineteenth Data Release", "Twentieth Data Release", "New O2 stars", "Lagoon Nebula", "Be star content in the Magellanic Clouds", "APOGEE"] }
+      - { name: "SDSS-V", about: "Data releases DR19 & DR20; BOSS, APOGEE and LVM spectra.",            papers: ["Nineteenth Data Release", "Twentieth Data Release", "New O2 stars", "65,000 OB Stars", "Lagoon Nebula", "Be star content in the Magellanic Clouds", "APOGEE"] }
       - { name: "AstroSat", about: "UVIT ultraviolet imaging of interacting galaxies; published catalogue.",          papers: ["AstroSat observations of interacting", "AstroSat photometry", "Star formation in NGC 7469"] }
       - { name: "VST–STEP", about: "Optical photometry of the Small Magellanic Cloud.",          papers: ["NGC 330", "Be content in young star clusters"] }
-      - { name: "Gaia", about: "Astrometric cluster membership for Galactic open clusters.",              papers: ["Be phenomenon in Galactic"] }
+      - { name: "Gaia", about: "Cluster membership, parallaxes and XP spectrophotometry.",              papers: ["Be phenomenon in Galactic", "65,000 OB Stars"] }
       - { name: "4MOST", about: "1001 Magellanic Clouds survey spectroscopy.",             papers: ["He II emission-line stars"] }
       - { name: "Chandrayaan-2 XSM", about: "Solar X-ray light curves; flare catalogue.", papers: ["Solar Flare Catalogue"] }
