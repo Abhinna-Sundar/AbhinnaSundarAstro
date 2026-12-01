@@ -1,19 +1,19 @@
 {
  "source": "SciX / NASA ADS",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "citations": 166,
  "h_index": 4,
  "refereed": 5,
  "papers": [
   {
-   "title": "SDSS-V LVM: Mapping of plasma temperatures in the Lagoon Nebula reveals the origin of long-standing chemical abundance discrepancies",
-   "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
+   "title": "Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V",
+   "authors": "Rix, Hans-Walter, … incl. Samantaray, A.S., et al.",
    "first": false,
    "year": 2026,
-   "pub": "arXiv e-prints, arXiv:2610.40045",
+   "pub": "arXiv e-prints, arXiv:2611.35632",
    "status": "preprint",
-   "bibcode": "2026arXiv261040045S",
-   "url": "https://scixplorer.org/abs/2026arXiv261040045S/abstract",
+   "bibcode": "2026arXiv261135632R",
+   "url": "https://scixplorer.org/abs/2026arXiv261135632R/abstract",
    "citations": 0
   },
   {
@@ -25,6 +25,17 @@
    "status": "published",
    "bibcode": "2026A&A...714L...3R",
    "url": "https://scixplorer.org/abs/2026A%26A...714L...3R/abstract",
+   "citations": 0
+  },
+  {
+   "title": "SDSS-V LVM: Mapping of plasma temperatures in the Lagoon Nebula reveals the origin of long-standing chemical abundance discrepancies",
+   "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "arXiv e-prints, arXiv:2610.40045",
+   "status": "preprint",
+   "bibcode": "2026arXiv261040045S",
+   "url": "https://scixplorer.org/abs/2026arXiv261040045S/abstract",
    "citations": 0
   },
   {
