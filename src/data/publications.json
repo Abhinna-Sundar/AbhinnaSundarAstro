@@ -1,10 +1,21 @@
 {
  "source": "SciX / NASA ADS",
- "updated": "2026-12-01",
+ "updated": "2026-12-06",
  "citations": 166,
  "h_index": 4,
  "refereed": 5,
  "papers": [
+  {
+   "title": "Untangling binary star systems with single-epoch APOGEE spectra",
+   "authors": "Seeburger, Rhys, … incl. Samantaray, A.S., et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "arXiv e-prints, arXiv:2612.04310",
+   "status": "preprint",
+   "bibcode": "2026arXiv261204310S",
+   "url": "https://scixplorer.org/abs/2026arXiv261204310S/abstract",
+   "citations": 0
+  },
   {
    "title": "Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V",
    "authors": "Rix, Hans-Walter, … incl. Samantaray, A.S., et al.",
@@ -39,17 +50,6 @@
    "citations": 0
   },
   {
-   "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
-   "authors": "SDSS Collaboration, et al.",
-   "first": false,
-   "year": 2026,
-   "pub": "The Astrophysical Journal Supplement Series, 285, 9",
-   "status": "published",
-   "bibcode": "2026ApJS..285....9S",
-   "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
-   "citations": 129
-  },
-  {
    "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
    "authors": "SDSS Collaboration, et al.",
    "first": false,
@@ -58,7 +58,18 @@
    "status": "preprint",
    "bibcode": "2026arXiv260726149S",
    "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
-   "citations": 12
+   "citations": 13
+  },
+  {
+   "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
+   "authors": "SDSS Collaboration, et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "The Astrophysical Journal Supplement Series, 285, 9",
+   "status": "published",
+   "bibcode": "2026ApJS..285....9S",
+   "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
+   "citations": 128
   },
   {
    "title": "From Astronomy to Astrology: Testing the Illusion of Zodiac-Based Personality Prediction with Machine Learning",
@@ -127,17 +138,6 @@
    "citations": 16
   },
   {
-   "title": "Solar Flare Catalogue from 3 Years of Chandrayaan-2 XSM Observations",
-   "authors": "Valluvan, Aravind Bharathi, … incl. Samantaray, A.S., et al.",
-   "first": false,
-   "year": 2024,
-   "pub": "Solar Physics, 299, 8",
-   "status": "published",
-   "bibcode": "2024SoPh..299....8V",
-   "url": "https://scixplorer.org/abs/2024SoPh..299....8V/abstract",
-   "citations": 7
-  },
-  {
    "title": "VizieR Online Data Catalog: AstroSat photometry of NGC 7469/IC 5283 SFRs (Samantaray+, 2024)",
    "authors": "Samantaray, A. S., et al.",
    "first": true,
@@ -147,6 +147,17 @@
    "bibcode": "2024yCat..36860241S",
    "url": "https://scixplorer.org/abs/2024yCat..36860241S/abstract",
    "citations": 0
+  },
+  {
+   "title": "Solar Flare Catalogue from 3 Years of Chandrayaan-2 XSM Observations",
+   "authors": "Valluvan, Aravind Bharathi, … incl. Samantaray, A.S., et al.",
+   "first": false,
+   "year": 2024,
+   "pub": "Solar Physics, 299, 8",
+   "status": "published",
+   "bibcode": "2024SoPh..299....8V",
+   "url": "https://scixplorer.org/abs/2024SoPh..299....8V/abstract",
+   "citations": 7
   },
   {
    "title": "Star formation in NGC 7469/IC 5283 interacting galaxies",
