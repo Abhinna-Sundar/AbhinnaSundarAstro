@@ -1,0 +1,24 @@
+---
+// Full text of one news story: used in the reader box and on the story's own page.
+import { render } from 'astro:content';
+import { url } from '../lib/data.js';
+const { story, level = 'h2', id } = Astro.props;
+const { Content } = await render(story);
+const d = story.data, H = level;
+const fmt = x => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const icon = { data: 'Data', docs: 'Docs', paper: 'Paper', pdf: 'PDF', image: 'Image', video: 'Video', page: 'Link' };
+const shots = [d.image, ...d.gallery].filter(Boolean);
+const fig = i => `${i.caption ? i.caption + ' ' : ''}`;
+---
+<article class="story">
+  <p class="kick">{d.section}</p>
+  <H id={id} class="story-h">{d.title}</H>
+  <p class="story-date"><time datetime={d.date.toISOString().slice(0, 10)}>{fmt(d.date)}</time></p>
+  <p class="deck">{d.description}</p>
+  {shots.slice(0, 1).map(i => <figure class="shot"><img src={url(i.src)} alt={i.alt} loading="lazy" /><figcaption>{fig(i)}<span>Credit: <a href={i.page} target="_blank" rel="noopener">{i.credit}</a> · {i.licence}</span></figcaption></figure>)}
+  {d.facts.length > 0 && <dl class="factbox">{d.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+  <div class="prose"><Content /></div>
+  {shots.slice(1).map(i => <figure class="shot"><img src={url(i.src)} alt={i.alt} loading="lazy" /><figcaption>{fig(i)}<span>Credit: <a href={i.page} target="_blank" rel="noopener">{i.credit}</a> · {i.licence}</span></figcaption></figure>)}
+  {d.attachments.length > 0 && <div class="attach"><p class="eyebrow">Attachments</p><ul>{d.attachments.map(a => <li><a href={a.url} target="_blank" rel="noopener"><span>{icon[a.kind] || 'Link'}</span>{a.label} ↗</a></li>)}</ul></div>}
+  <div class="srcs"><p class="eyebrow">Sources</p><ul>{d.sources.map(a => <li><a href={a.url} target="_blank" rel="noopener">{a.label}</a></li>)}</ul></div>
+</article>

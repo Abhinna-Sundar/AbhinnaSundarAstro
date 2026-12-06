@@ -3,7 +3,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 4 * * 1"     # every Monday 04:17 UTC: refresh papers & citations
+    - cron: "17 4 * * 1"         # every Monday 04:17 UTC: papers, citations & news
+    - cron: "17 4 * * 0,2-6"     # the other days: news only
   workflow_dispatch: {}        # "Run workflow" button in the Actions tab
 permissions:
   contents: write
@@ -21,16 +22,23 @@ jobs:
       - name: Download pictures listed in src/data/images.yaml
         run: npm run fetch:images
       - name: Update papers and citations from SciX/ADS
+        if: github.event.schedule != '17 4 * * 0,2-6'
         env: { ADS_TOKEN: "${{ secrets.ADS_TOKEN }}" }
         run: npm run fetch:pubs
-      - name: Save the updated paper list back to the repository
+      - name: Collect astronomy news
+        continue-on-error: true    # a news problem never stops the website from publishing
+        run: npm run fetch:news
+      - name: Save the updated papers and news back to the repository
         run: |
+          git config user.name "website-bot"
+          git config user.email "website-bot@users.noreply.github.com"
           if ! git diff --quiet src/data/publications.json; then
-            git config user.name "website-bot"
-            git config user.email "website-bot@users.noreply.github.com"
             git commit -m "Update publications from SciX/ADS" src/data/publications.json
-            git push
           fi
+          if ! git diff --quiet src/data/news-feed.json; then
+            git commit -m "Update astronomy news" src/data/news-feed.json
+          fi
+          if [ -n "$(git log origin/main..HEAD --oneline)" ]; then git push; fi
       - name: Ask GitHub Pages for this site's address
         id: pages
         uses: actions/configure-pages@v5

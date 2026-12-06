@@ -1,0 +1,122 @@
+---
+import fs from 'node:fs';
+import Layout from '../../layouts/Layout.astro';
+import Story from '../../components/Story.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/data.js';
+
+// Two kinds of stories, sorted together by date:
+// 1. written for this site (src/content/news/*.md)
+// 2. collected every day from the observatories (scripts/fetch-news.mjs → src/data/news-feed.json)
+const written = await getCollection('news', s => !s.data.draft);
+const feed = fs.existsSync('src/data/news-feed.json') ? JSON.parse(fs.readFileSync('src/data/news-feed.json', 'utf8')) : [];
+const covered = [...new Set(written.flatMap(s => JSON.stringify(s.data).match(/https?:\/\/[^"]+/g) || []))].map(u => u.replace(/^https?:\/\/(www\.)?|\/+$/g, ''));
+const have = src => fs.existsSync('public' + src);
+
+const stories = [
+  ...written.map(s => ({
+    id: s.id, story: s, href: url(`/news/${s.id}/`), title: s.data.title, date: s.data.date, section: s.data.section, text: s.data.description,
+    pinned: s.data.lead, facts: s.data.facts,
+    image: s.data.image && { src: s.data.image.src, alt: s.data.image.alt, by: `${s.data.image.credit} · ${s.data.image.licence}` },
+  })),
+  ...feed.filter(i => !covered.includes(i.url.replace(/^https?:\/\/(www\.)?|\/+$/g, ''))).map(i => ({
+    id: i.id, auto: i, href: i.url, title: i.title, date: new Date(i.date), section: i.source, text: i.text, facts: [],
+    image: i.image && have(i.image.src) ? { src: i.image.src, alt: '', by: `${i.image.credit} · CC BY 4.0` } : null,
+  })),
+].sort((a, b) => b.date - a.date);
+
+// The pinned story leads for three weeks, then the newest story with a picture takes over.
+const fresh = s => Date.now() - s.date < 21 * 864e5;
+const lead = stories.find(s => s.pinned && fresh(s)) || stories.find(s => s.image && s.text) || stories[0];
+const rest = stories.filter(s => s !== lead);
+const full = rest.filter(s => s.image && s.text).slice(0, 11);
+const side = full.slice(0, 2), columns = full.slice(2), headlines = rest.filter(s => !full.includes(s)).slice(0, 16);
+const shown = [lead, ...full, ...headlines];
+const boxed = shown.filter(s => s.story || s.auto.text);
+
+const fmt = (x, o = { day: 'numeric', month: 'short', year: 'numeric' }) => x.toLocaleDateString('en-GB', { ...o, timeZone: 'UTC' });
+const long = x => fmt(x, { day: 'numeric', month: 'long', year: 'numeric' });
+const link = s => ({ href: s.href, ...(s.story || s.auto.text ? { 'data-story': s.id } : { target: '_blank', rel: 'noopener' }) });
+const short = t => t.length <= 230 ? t : t.slice(0, 230).replace(/\s+\S*$/, '').replace(/[\s.,;:—–]+$/, '') + '…';
+const sources = [...new Map(shown.flatMap(s => s.story ? s.story.data.sources : [{ label: `${s.section}: ${s.title}`, url: s.href }]).map(x => [x.url, x])).values()];
+---
+<Layout title="Astronomy news" description="New results and data releases in astronomy, updated daily: Gaia, Webb, Hubble, ESO, NOIRLab, Rubin, Euclid, Roman, 4MOST, SDSS and more." current="news">
+<section><div class="wrap paper">
+  <header class="masthead">
+    <h1>Astronomy News</h1>
+    <p><span>New results and data releases, updated daily</span><span>Last updated {long(new Date())}</span></p>
+  </header>
+
+  <div class="front">
+    <article class="item lead">
+      {lead.image && <img src={url(lead.image.src)} alt={lead.image.alt} />}
+      <p class="kick">{lead.section} <time>{fmt(lead.date)}</time></p>
+      <h2><a {...link(lead)}>{lead.title}</a></h2>
+      <p>{short(lead.text)}</p>
+      {lead.facts.length > 0 && <dl class="factbox">{lead.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+      {lead.image && <small>Image: {lead.image.by}</small>}
+    </article>
+    <div class="side">
+      {side.map(s => (
+        <article class="item">
+          <img src={url(s.image.src)} alt={s.image.alt} />
+          <p class="kick">{s.section} <time>{fmt(s.date)}</time></p>
+          <h3><a {...link(s)}>{s.title}</a></h3>
+          <p>{short(s.text)}</p>
+          <small>Image: {s.image.by}</small>
+        </article>))}
+    </div>
+  </div>
+
+  <div class="columns">
+    {columns.map(s => (
+      <article class="item">
+        <img src={url(s.image.src)} alt={s.image.alt} loading="lazy" />
+        <p class="kick">{s.section} <time>{fmt(s.date)}</time></p>
+        <h3><a {...link(s)}>{s.title}</a></h3>
+        <p>{short(s.text)}</p>
+        <small>Image: {s.image.by}</small>
+      </article>))}
+  </div>
+
+  {headlines.length > 0 && <section class="heads">
+    <h2>More headlines</h2>
+    <ul>{headlines.map(s => <li class="item"><p class="kick">{s.section} <time>{fmt(s.date)}</time></p><a {...link(s)}>{s.title}</a></li>)}</ul>
+  </section>}
+
+  <footer class="colophon">
+    <h2>Sources</h2>
+    <p>Some stories are written for this site from the official announcements. The others are collected automatically from ESO, ESA/Webb, ESA/Hubble, NOIRLab, NASA and SDSS, and quote the opening of the announcement; ESO, ESA and NOIRLab texts are used under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, shortened. Pictures are public domain or Creative Commons and stay under the licence named beside each one.</p>
+    <details><summary>All {sources.length} sources</summary>
+      <ul>{sources.map(x => <li><a href={x.url} target="_blank" rel="noopener">{x.label}</a></li>)}</ul>
+    </details>
+  </footer>
+
+  {boxed.map(s => (
+    <dialog class="reader" id={`story-${s.id}`} aria-labelledby={`h-${s.id}`}>
+      <div class="reader-bar">{s.story ? <a href={s.href}>Open as a page</a> : <span>From {s.section}</span>}<button class="iconbtn" type="button" data-close autofocus>Close</button></div>
+      {s.story ? <Story story={s.story} id={`h-${s.id}`} /> : (
+        <article class="story">
+          <p class="kick">{s.section}</p>
+          <h2 id={`h-${s.id}`} class="story-h">{s.title}</h2>
+          <p class="story-date"><time datetime={s.date.toISOString().slice(0, 10)}>{long(s.date)}</time></p>
+          {s.image && <figure class="shot"><img src={url(s.image.src)} alt="" loading="lazy" /><figcaption><span>Credit: <a href={s.auto.image.page} target="_blank" rel="noopener">{s.auto.image.credit}</a> · CC BY 4.0</span></figcaption></figure>}
+          <div class="prose"><p>{s.text}</p></div>
+          <div class="attach"><ul><li><a href={s.href} target="_blank" rel="noopener"><span>Link</span>Read the full story at {s.section} ↗</a></li></ul></div>
+          <div class="srcs"><p class="eyebrow">Source</p><ul><li>Text: <a href={s.href} target="_blank" rel="noopener">{s.section}</a>{s.auto.licence && <>, opening of the announcement, <a href={s.auto.licence.url} target="_blank" rel="noopener">{s.auto.licence.name}</a></>}</li></ul></div>
+        </article>)}
+    </dialog>))}
+</div></section>
+<script>
+  // Stories open in a box on this page; without JavaScript the links go to the story's own page or its source.
+  document.querySelectorAll<HTMLAnchorElement>('[data-story]').forEach(a => a.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const d = document.getElementById('story-' + a.dataset.story) as HTMLDialogElement | null;
+    if (!d?.showModal) return;
+    e.preventDefault(); d.showModal(); d.scrollTop = 0;
+  }));
+  document.querySelectorAll<HTMLDialogElement>('dialog.reader').forEach(d => {
+    d.addEventListener('click', e => { if (e.target === d || (e.target as Element).closest('[data-close]')) d.close(); });
+  });
+</script>
+</Layout>

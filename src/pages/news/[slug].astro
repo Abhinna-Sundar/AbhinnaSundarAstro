@@ -1,0 +1,16 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Story from '../../components/Story.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/data.js';
+export async function getStaticPaths() {
+  return (await getCollection('news', s => !s.data.draft)).map(s => ({ params: { slug: s.id }, props: { story: s } }));
+}
+const { story } = Astro.props;
+---
+<Layout title={story.data.title} description={story.data.description} current="news">
+<section><div class="wrap article">
+  <p class="eyebrow" style="margin-bottom:20px"><a href={url('/news/')} style="text-decoration:none">← All news</a></p>
+  <Story story={story} level="h1" />
+</div></section>
+</Layout>
