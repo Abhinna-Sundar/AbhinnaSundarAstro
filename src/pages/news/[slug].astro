@@ -8,7 +8,7 @@ export async function getStaticPaths() {
 }
 const { story } = Astro.props;
 ---
-<Layout title={story.data.title} description={story.data.description} current="news">
+<Layout title={story.data.title} description={story.data.description} current="news" image={story.data.image?.src}>
 <section><div class="wrap article">
   <p class="eyebrow" style="margin-bottom:20px"><a href={url('/news/')} style="text-decoration:none">← All news</a></p>
   <Story story={story} level="h1" />

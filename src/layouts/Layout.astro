@@ -1,24 +1,35 @@
 ---
 import '../styles/global.css';
 import { profile, fonts, url } from '../lib/data.js';
-const { title, description = profile.lede, current = '' } = Astro.props;
+const { title, description = profile.lede, current = '', image = profile.photo } = Astro.props;
 const [fd, fb] = fonts[profile.font] || fonts['sora-inter'];
 const fam = f => f.replace(/ /g, '+') + ':wght@400;500;600;700';
 const fontHref = `https://fonts.googleapis.com/css2?family=${[...new Set([fd, fb])].map(fam).join('&family=')}&family=JetBrains+Mono:wght@400;500&display=swap`;
 const parts = profile.name.split(' ');
 const mark = profile.name;
-const nav = [['about','About'],['research','Research'],['projects','Data & ML'],['writing','Writing'],['travel','Travel'],['news','News']];
+const page = new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site).href;
+const home = !title;
+const person = { '@context': 'https://schema.org', '@type': 'Person', name: profile.name, url: new URL(url('/'), Astro.site).href, image: new URL(url(profile.photo), Astro.site).href, jobTitle: 'PhD researcher in astrophysics', affiliation: { '@type': 'CollegeOrUniversity', name: 'Heidelberg University' }, knowsAbout: ['Astrophysics', 'Be stars', 'Magellanic Clouds', 'Data science', 'Machine learning'], sameAs: profile.links.map(l => l.url) };
+const nav = [['about','About'],['research','Research'],['projects','Data & ML'],['writing','Writing'],['travel','Travel'],['news','News'],['opportunities','Opportunities']];
 ---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <title>{title ? `${title} · ${profile.name}` : profile.name}</title>
+  <title>{title ? `${title} · ${profile.name}` : `${profile.name} · Astrophysicist and data scientist, Heidelberg`}</title>
   <meta name="description" content={description} />
   <meta property="og:title" content={title || profile.name} />
   <meta property="og:description" content={description} />
-  <meta property="og:image" content={new URL(url(profile.photo), Astro.site)} />
+  <meta property="og:image" content={new URL(url(image || profile.photo), Astro.site)} />
+  <meta property="og:url" content={page} />
+  <link rel="canonical" href={page} />
+  <link rel="sitemap" href={url('/sitemap.xml')} />
+  {profile.google_verification && <meta name="google-site-verification" content={profile.google_verification} />}
+  {home && <script is:inline type="application/ld+json" set:html={JSON.stringify(person).replace(/</g, '\\u003c')} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={profile.name} />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
   <link rel="alternate" type="application/rss+xml" title="Writing" href={url('/rss.xml')} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -41,11 +52,13 @@ const nav = [['about','About'],['research','Research'],['projects','Data & ML'],
 <footer><div class="wrap">
   <span>© {new Date().getFullYear()} {profile.name} · {profile.location.name}</span>
   <span>Sky: d3-celestial star data (O. Frohn) and Astronomy Engine. Map: Natural Earth via world-atlas. Image credits are shown on each picture.</span>
+  {profile.goatcounter && <span>Visits are counted with <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">GoatCounter</a>, without cookies.</span>}
 </div></footer>
 <script is:inline>
 const r=document.documentElement;
 document.getElementById('themeBtn').onclick=()=>{const d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 const n=document.getElementById('nav'),m=document.getElementById('menuBtn');m.onclick=()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)};
 </script>
+{profile.goatcounter && import.meta.env.PROD && <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${profile.goatcounter}.goatcounter.com/count`}></script>}
 </body>
 </html>

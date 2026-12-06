@@ -3,8 +3,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 4 * * 1"         # every Monday 04:17 UTC: papers, citations & news
-    - cron: "17 4 * * 0,2-6"     # the other days: news only
+    - cron: "17 4 * * 1"         # every Monday 04:17 UTC: papers, citations, news & jobs
+    - cron: "17 4 * * 0,2-6"     # the other days: news & jobs
   workflow_dispatch: {}        # "Run workflow" button in the Actions tab
 permissions:
   contents: write
@@ -28,6 +28,9 @@ jobs:
       - name: Collect astronomy news
         continue-on-error: true    # a news problem never stops the website from publishing
         run: npm run fetch:news
+      - name: Collect PhD openings
+        continue-on-error: true
+        run: npm run fetch:jobs
       - name: Save the updated papers and news back to the repository
         run: |
           git config user.name "website-bot"
@@ -37,6 +40,9 @@ jobs:
           fi
           if ! git diff --quiet src/data/news-feed.json; then
             git commit -m "Update astronomy news" src/data/news-feed.json
+          fi
+          if ! git diff --quiet src/data/jobs-feed.json; then
+            git commit -m "Update PhD openings" src/data/jobs-feed.json
           fi
           if [ -n "$(git log origin/main..HEAD --oneline)" ]; then git push; fi
       - name: Ask GitHub Pages for this site's address

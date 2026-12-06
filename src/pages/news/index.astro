@@ -1,6 +1,7 @@
 ---
 import fs from 'node:fs';
 import Layout from '../../layouts/Layout.astro';
+import Coffee from '../../components/Coffee.astro';
 import Story from '../../components/Story.astro';
 import { getCollection } from 'astro:content';
 import { url } from '../../lib/data.js';
@@ -40,7 +41,7 @@ const link = s => ({ href: s.href, ...(s.story || s.auto.text ? { 'data-story': 
 const short = t => t.length <= 230 ? t : t.slice(0, 230).replace(/\s+\S*$/, '').replace(/[\s.,;:—–]+$/, '') + '…';
 const sources = [...new Map(shown.flatMap(s => s.story ? s.story.data.sources : [{ label: `${s.section}: ${s.title}`, url: s.href }]).map(x => [x.url, x])).values()];
 ---
-<Layout title="Astronomy news" description="New results and data releases in astronomy, updated daily: Gaia, Webb, Hubble, ESO, NOIRLab, Rubin, Euclid, Roman, 4MOST, SDSS and more." current="news">
+<Layout title="Astronomy news" description="New results and data releases in astronomy, updated daily: Gaia, Webb, Hubble, ESO, NOIRLab, Rubin, Euclid, Roman, 4MOST, SDSS and more." current="news" image={lead.image?.src}>
 <section><div class="wrap paper">
   <header class="masthead">
     <h1>Astronomy News</h1>
@@ -83,6 +84,8 @@ const sources = [...new Map(shown.flatMap(s => s.story ? s.story.data.sources : 
     <h2>More headlines</h2>
     <ul>{headlines.map(s => <li class="item"><p class="kick">{s.section} <time>{fmt(s.date)}</time></p><a {...link(s)}>{s.title}</a></li>)}</ul>
   </section>}
+
+  <Coffee />
 
   <footer class="colophon">
     <h2>Sources</h2>

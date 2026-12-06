@@ -46,3 +46,14 @@ stats:
 # Fonts: pick one of  cormorant-inter | sora-inter | space-grotesk-plex | fraunces-inter |
 #        instrument | dm | outfit-manrope | jakarta | syne-inter
 font: "cormorant-inter"
+
+# "Buy me a coffee" note on the News and Opportunities pages. Both are optional;
+# the note stays hidden on the live site until at least one is filled in.
+coffee:
+  url: "https://ko-fi.com/abhinnasundar"    # your Ko-fi page
+  upi: ""                                   # optional UPI ID for India (everyone would see it)
+
+# Search engines: the code from Google Search Console ("HTML tag" method, only the content="…" part)
+google_verification: ""
+# Visitor counter: the name you choose at goatcounter.com (the part before .goatcounter.com)
+goatcounter: ""

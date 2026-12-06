@@ -1,0 +1,78 @@
+---
+import fs from 'node:fs';
+import Coffee from '../components/Coffee.astro';
+import Layout from '../layouts/Layout.astro';
+import { load } from '../lib/data.js';
+const o = load('opportunities.yaml');
+const F = 'src/data/jobs-feed.json';
+const feed = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : [];
+const iso = d => d instanceof Date ? d.toISOString().slice(0, 10) : d || '';
+const today = new Date().toISOString().slice(0, 10);
+const seen = new Set();
+const tidy = (list, kind) => list.map(x => ({ ...x, kind, deadline: iso(x.deadline), org: x.org || o.hosts[x.host] || x.host || '' }))
+  .filter(x => !x.deadline || x.deadline >= today)
+  .filter(x => { const k = `${x.title}|${x.org}`.toLowerCase(); return !seen.has(k) && seen.add(k); });
+const all = [...tidy(o.summer, 'summer'), ...tidy([...o.phd, ...feed], 'phd')].sort((a, b) => (a.deadline || '9').localeCompare(b.deadline || '9'));
+const n = k => all.filter(x => x.kind === k).length;
+const fmt = (d, opt) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { ...opt, timeZone: 'UTC' });
+---
+<Layout title="PhD positions and summer internships in astronomy" description="Open PhD positions and summer internships in astronomy and astrophysics, with deadlines and application links, updated daily." current="opportunities">
+<section><div class="wrap">
+  <div class="page-head">
+    <h1>Opportunities</h1>
+    <p>Open PhD positions and summer internships in astronomy. Updated {fmt(today, { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
+  </div>
+
+  <div class="jobfilter" role="group" aria-label="Show" hidden>
+    <button type="button" data-k="" aria-pressed="true">All {all.length}</button>
+    <button type="button" data-k="phd" aria-pressed="false">PhD {n('phd')}</button>
+    <button type="button" data-k="summer" aria-pressed="false">Summer {n('summer')}</button>
+  </div>
+
+  <ul class="jobs">
+    {all.map(x => (
+      <li data-kind={x.kind} data-deadline={x.deadline}>
+        <div class="by">{x.deadline ? <><b>{fmt(x.deadline, { day: 'numeric', month: 'short' })}</b><span data-left>{x.deadline.slice(0, 4)}</span></> : <span>Deadline in advert</span>}</div>
+        <div class="what">
+          <p class={`kind k-${x.kind}`}>{x.kind === 'phd' ? 'PhD' : 'Summer'}</p>
+          <h2>{x.title}</h2>
+          <p>{[x.org, x.place].filter(Boolean).join(' · ')}</p>
+          {x.note && <p>{x.note}</p>}
+          {x.source && <small>Listed on {x.source}</small>}
+        </div>
+        <a class="btn" href={x.url} target="_blank" rel="noopener" aria-label={`Details and how to apply: ${x.title}, ${x.org}`}>Apply ↗</a>
+      </li>))}
+  </ul>
+  <p class="note">Deadlines come from the adverts. Always check the date on the official page before you apply.</p>
+
+  <h2 class="sec">Plan ahead</h2>
+  <ul class="ahead">{o.ahead.map(x => <li><a href={x.url} target="_blank" rel="noopener">{x.title}, {x.org}</a><span>{x.when}</span></li>)}</ul>
+
+  <h2 class="sec">More places to look</h2>
+  <ul class="boards">{o.boards.map(x => <li><a class="tag" href={x.url} target="_blank" rel="noopener">{x.name} ↗</a></li>)}</ul>
+
+  <Coffee />
+</div></section>
+<script>
+  const rows = [...document.querySelectorAll<HTMLElement>('.jobs li')];
+  const bar = document.querySelector<HTMLElement>('.jobfilter')!;
+  // hide what has closed since the page was built, and count down the rest
+  const d = new Date(), today = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  for (const r of rows) {
+    if (!r.dataset.deadline) continue;
+    const left = Math.round((Date.parse(r.dataset.deadline) - today) / 864e5);
+    if (left < 0) r.remove();
+    else r.querySelector('[data-left]')!.textContent = left === 0 ? 'today' : left === 1 ? 'tomorrow' : `${left} days left`;
+    r.classList.toggle('closing', left <= 7);
+  }
+  bar.hidden = false;
+  bar.querySelectorAll('button').forEach(b => {
+    const k = b.dataset.k!;
+    b.textContent = b.textContent!.replace(/\d+/, String(rows.filter(r => r.isConnected && (!k || r.dataset.kind === k)).length));
+    b.addEventListener('click', () => {
+      bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      rows.forEach(r => { r.hidden = !!k && r.dataset.kind !== k; });
+    });
+  });
+</script>
+</Layout>

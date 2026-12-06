@@ -1,0 +1,46 @@
+# ── Opportunities page ─────────────────────────────────────
+# PhD openings from EAS, INSPIRE and ETH Zurich are added automatically every day
+# (scripts/fetch-jobs.mjs). This file holds what is added by hand.
+# An entry with a "deadline" disappears on its own the day after it.
+
+phd:
+  - { title: "Funded PhD studentships in astrophysics", org: "University of Edinburgh", place: "United Kingdom", deadline: 2027-01-05, url: "https://study.ed.ac.uk/programmes/postgraduate-research/189-astrophysics", note: "September 2027 start." }
+  - { title: "Funded PhD studentships in astrophysics", org: "University of Bristol", place: "United Kingdom", deadline: 2027-01-19, url: "https://www.bristol.ac.uk/physics/research/astrophysics/postgrad/phd-studentships/", note: "Open to UK and overseas applicants." }
+
+summer:
+  - { title: "ASPIRE summer research school", org: "Anton Pannekoek Institute, University of Amsterdam", place: "Netherlands", deadline: 2026-12-18, url: "https://aspire.science.uva.nl/", note: "28 June to 6 August 2027, on site." }
+  - { title: "Student summer internship", org: "Max Planck Institute for Astronomy, Heidelberg", place: "Germany", deadline: 2027-01-14, url: "https://www.mpia.de/en/careers/internships/summer", note: "Fully funded. Bachelor and master students from anywhere; not for PhD students." }
+  - { title: "ESO Summer Research Programme: 7 projects", org: "European Southern Observatory, Garching", place: "Germany", deadline: 2027-01-31, url: "https://www.eso.org/sci/meetings/2027/SummerResearch2027.html", note: "28 June to 6 August 2027, on site. Apply on ESO's recruitment portal." }
+  - { title: "Summer student research", org: "National Radio Astronomy Observatory", place: "United States", deadline: 2027-02-01, url: "https://science.nrao.edu/opportunities/student-programs/summerstudents", note: "Several tracks; only some take international students." }
+  - { title: "SAO Astronomy Summer Intern Program", org: "Center for Astrophysics, Harvard & Smithsonian", place: "United States", deadline: 2027-02-01, url: "https://www.cfa.harvard.edu/opportunities/graduate-undergraduate-programs/reu-summer-intern-program", note: "Portal opens by 10 January. A US-funded REU, so check the citizenship rules." }
+  - { title: "CERN Summer Student Programme 2027", org: "CERN, Geneva", place: "Switzerland", url: "https://careers.cern/programmes/summer-studentship/", note: "Listed now; the deadline is in the advert. Particle physics and computing. Not for PhD students." }
+
+# Not open right now. Shown under "Plan ahead".
+ahead:
+  - { title: "Space Astronomy Summer Program", org: "STScI, Baltimore", when: "Opens January 2027", url: "https://www.stsci.edu/opportunities/space-astronomy-summer-program" }
+  - { title: "LEAPS summer programme", org: "Leiden Observatory and ESA", when: "2027 dates not out; last deadline was 6 February", url: "https://leaps.strw.leidenuniv.nl/" }
+  - { title: "IMPRS PhD, about 25 positions", org: "Max Planck, Garching", when: "Next call opens August 2027", url: "https://www.imprs-astro.mpg.de/" }
+  - { title: "IMPRS-HD PhD", org: "Heidelberg", when: "Calls every summer; last deadline was 3 November", url: "https://www.imprs-hd.mpg.de/3192/Application" }
+  - { title: "PhD programme", org: "Leiden Observatory", when: "Yearly; last deadline was 15 November", url: "https://local.strw.leidenuniv.nl/jobs/phd/" }
+
+boards:
+  - { name: "AAS Job Register", url: "https://aas.org/jobregister" }
+  - { name: "EAS Job Directory", url: "https://eas.unige.ch/jobs.jsp" }
+  - { name: "INSPIRE jobs", url: "https://inspirehep.net/jobs?field_of_interest=astro-ph&rank=PHD" }
+  - { name: "RAS careers", url: "https://ras.ac.uk/education-and-careers/careers" }
+  - { name: "jobs.ac.uk", url: "https://www.jobs.ac.uk/search/?keywords=astrophysics" }
+  - { name: "EURAXESS", url: "https://euraxess.ec.europa.eu/jobs/search" }
+  - { name: "FindAPhD", url: "https://www.findaphd.com/phds/astrophysics/" }
+  - { name: "ETH Zurich jobs", url: "https://jobs.ethz.ch/" }
+  - { name: "ESO jobs", url: "https://recruitment.eso.org/" }
+  - { name: "LinkedIn search", url: "https://www.linkedin.com/jobs/search/?keywords=PhD%20astrophysics" }
+  - { name: "X (Twitter) search", url: "https://x.com/search?q=astronomy%20PhD%20position&f=live" }
+
+# Names for e-mail domains in EAS adverts, whose titles often leave the university out
+hosts:
+  ast.cam.ac.uk: "University of Cambridge"
+  ku.dk: "Niels Bohr Institute, University of Copenhagen"
+  ia.forth.gr: "Institute of Astrophysics, FORTH"
+  chalmers.se: "Chalmers University of Technology, Gothenburg"
+  space.dtu.dk: "DTU Space, Technical University of Denmark"
+  herts.ac.uk: "University of Hertfordshire"
