@@ -1,5 +1,85 @@
 [
  {
+  "image": null,
+  "id": "nasa-images",
+  "title": "Roman Image Gallery",
+  "date": "2026-12-07T23:32:34.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/mission/roman-space-telescope/images/",
+  "text": "",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-videos",
+  "title": "Roman Video Gallery",
+  "date": "2026-12-07T23:32:30.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/mission/roman-space-telescope/videos/",
+  "text": "",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-news",
+  "title": "News",
+  "date": "2026-12-07T23:08:39.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/mission/roman-space-telescope/news/",
+  "text": "",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+  "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+  "date": "2026-12-07T20:36:30.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+  "text": "Explore Roman's Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
+  "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+  "date": "2026-12-07T20:36:13.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+  "text": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster",
+  "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+  "date": "2026-12-07T20:34:40.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+  "text": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-in-single-new-image-nasas-roman-captures-galaxy-in-flux",
+  "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+  "date": "2026-12-07T20:32:40.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+  "text": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
+  "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+  "date": "2026-12-07T20:31:28.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+  "text": "See a display of the starlight suppressing prowess from NASA's Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+  "licence": null
+ },
+ {
   "image": {
    "src": "/images/remote/news/eso2607a.jpg",
    "from": "https://cdn.eso.org/images/screen/eso2607a.jpg",
@@ -374,118 +454,6 @@
   "source": "ESA/Hubble",
   "url": "https://esahubble.org/news/heic2611/",
   "text": "Our home galaxy, the Milky Way, grew to its current size in part by consuming smaller galaxies. Now, new data from the NASA/ESA Hubble Space Telescope show definitive evidence of a dwarf galaxy merging with the young Milky Way galaxy in the earliest phases of its evolution. This finding extends our knowledge of our galaxy’s history 1.8 billion years farther back in time than before.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/weic2617a.jpg",
-   "from": "https://cdn.esawebb.org/archives/images/screen/weic2617a.jpg",
-   "page": "https://esawebb.org/images/weic2617a/",
-   "credit": "ESA/Webb, NASA & CSA, F. Peißker, J. Lu, F. Yusef-Zadeh, N. B. Sabha, C. Chan"
-  },
-  "id": "esa-webb-weic2617",
-  "title": "Webb reveals dust and water surviving in the extreme environment around the Milky Way’s central black hole",
-  "date": "2026-08-11T08:00:00.000Z",
-  "source": "ESA/Webb",
-  "url": "https://esawebb.org/news/weic2617/",
-  "text": "Using the NASA/ESA/CSA James Webb Space Telescope, an international team of astronomers have discovered that dust and water can form and survive surprisingly close to the supermassive black hole at the centre of our Milky Way galaxy. The observations reveal that the evolved star IRS 3 continues to enrich its surroundings with newly formed material despite the intense radiation environment around Sagittarius A*.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/weic2616a.jpg",
-   "from": "https://cdn.esawebb.org/archives/images/screen/weic2616a.jpg",
-   "page": "https://esawebb.org/images/weic2616a/",
-   "credit": "NASA, ESA, CSA, STScI. Image Processing: A. Pagan (STScI)."
-  },
-  "id": "esa-webb-weic2616",
-  "title": "Lion Nebula roars to life for Webb",
-  "date": "2026-08-10T14:00:00.000Z",
-  "source": "ESA/Webb",
-  "url": "https://esawebb.org/news/weic2616/",
-  "text": "Observing across the starry “plains” of space, the NASA/ESA/CSA James Webb Space Telescope has taken images of NGC 2392, nicknamed the Lion Nebula.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": null,
-  "id": "sdss-sdss-launches-twentieth-release",
-  "title": "Sloan Digital Sky Survey Launches Data Release 20",
-  "date": "2026-07-30T18:17:00.000Z",
-  "source": "SDSS",
-  "url": "https://www.sdss.org/sdss-launches-twentieth-release/",
-  "text": "",
-  "licence": null
- },
- {
-  "image": null,
-  "id": "sdss-black-hole-mapper-release-20",
-  "title": "Mapping Monsters: SDSS-V Data Release 20 Unveils All-Sky Views of Supermassive Black Holes",
-  "date": "2026-07-30T18:16:00.000Z",
-  "source": "SDSS",
-  "url": "https://www.sdss.org/black-hole-mapper-release-20/",
-  "text": "",
-  "licence": null
- },
- {
-  "image": null,
-  "id": "sdss-local-volume-mapper-release-20",
-  "title": "Cosmic Mayhem in High Definition: The Local Volume Mapper Unveils Hyperspectral Maps of Galactic Nurseries",
-  "date": "2026-07-30T18:03:52.000Z",
-  "source": "SDSS",
-  "url": "https://www.sdss.org/local-volume-mapper-release-20/",
-  "text": "",
-  "licence": null
- },
- {
-  "image": null,
-  "id": "sdss-milky-way-mapper-release-20",
-  "title": "Charting the Galaxy: SDSS-V Releases Latest All-Sky Spectra Including First Optical Spectra from the Southern Hemisphere",
-  "date": "2026-07-30T17:55:00.000Z",
-  "source": "SDSS",
-  "url": "https://www.sdss.org/milky-way-mapper-release-20/",
-  "text": "",
-  "licence": null
- },
- {
-  "image": {
-   "src": "/images/remote/news/eso2611a.jpg",
-   "from": "https://cdn.eso.org/images/screen/eso2611a.jpg",
-   "page": "https://www.eso.org/public/images/eso2611a/",
-   "credit": "ESO/M. Montargès et al. Background: N. Rissinger ( skysurvey.org )"
-  },
-  "id": "eso-eso2611",
-  "title": "Astronomers find strongest evidence yet that Betelgeuse has a companion",
-  "date": "2026-07-28T12:00:00.000Z",
-  "source": "ESO",
-  "url": "https://www.eso.org/public/news/eso2611/",
-  "text": "At long last, astronomers have firm evidence that Betelgeuse, one of the most famous stars in the night sky, is not alone. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT), a team led by French researcher Miguel Montargès obtained the clearest image ever of what likely is Betelgeuse B, the star orbiting Betelgeuse. “This is the conclusion of a century-long quest,” says Montargès.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/eso2610a.jpg",
-   "from": "https://cdn.eso.org/images/screen/eso2610a.jpg",
-   "page": "https://www.eso.org/public/images/eso2610a/",
-   "credit": "ESO/M. Kornmesser"
-  },
-  "id": "eso-eso2610",
-  "title": "New ‘exomoon’ detection challenges cosmic labels",
-  "date": "2026-07-22T15:00:00.000Z",
-  "source": "ESO",
-  "url": "https://www.eso.org/public/news/eso2610/",
-  "text": "Observations made with the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have revealed evidence for a moon-like object in the CD-35 2722 system. Unlike moons in our Solar System, the newly found object does not orbit a planet, raising questions about what to name it. Instead, it circles a brown dwarf, an object larger than a planet, that orbits the CD-35 2722 star. If confirmed, this could be the first ‘moon’ discovered outside our Solar System.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
