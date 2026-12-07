@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import Coffee from '../components/Coffee.astro';
 import Layout from '../layouts/Layout.astro';
-import { load } from '../lib/data.js';
+import { load, url } from '../lib/data.js';
 const o = load('opportunities.yaml');
 const F = 'src/data/jobs-feed.json';
 const feed = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : [];
@@ -44,6 +44,8 @@ const fmt = (d, opt) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', {
       </li>))}
   </ul>
   <p class="note">Deadlines come from the adverts. Always check the date on the official page before you apply.</p>
+
+  <p class="note">Know an opening that should be here, or have a question? <a href={url('/contact/?about=listing')}>Write to me</a>.</p>
 
   <h2 class="sec">Plan ahead</h2>
   <ul class="ahead">{o.ahead.map(x => <li><a href={x.url} target="_blank" rel="noopener">{x.title}, {x.org}</a><span>{x.when}</span></li>)}</ul>

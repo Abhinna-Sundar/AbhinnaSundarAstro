@@ -40,7 +40,7 @@ nav.links a:hover{color:var(--fg);background:var(--surface-2)}
 nav.links a[aria-current="page"]{color:var(--fg);background:var(--surface-2)}
 .iconbtn{border:1px solid var(--line);background:var(--surface);color:var(--fg);height:36px;min-width:36px;border-radius:8px;cursor:pointer;font:500 13px var(--f-body);padding:0 10px}
 #menuBtn{display:none}
-@media (max-width:960px){
+@media (max-width:1060px){
   #menuBtn{display:inline-block;margin-left:auto}
   nav.links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px))}
   nav.links.open{display:flex}
@@ -420,3 +420,22 @@ html:has(dialog.reader[open]){overflow:hidden}
 .coffee p{flex:1 1 300px;margin:0;color:var(--muted)}
 .coffee-go{display:flex;flex-wrap:wrap;gap:8px}
 .coffee .upi span{font-weight:400;color:var(--muted);user-select:all}
+
+/* contact form */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:56px;align-items:start}
+.cform,.cform label{display:grid;gap:18px}
+.cform label{gap:6px;font-weight:500;font-size:15px}
+.cform small{font-weight:400;color:var(--muted)}
+.cform .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cform input:not([type=checkbox]),.cform select,.cform textarea{width:100%;min-width:0;font:400 16px/1.5 var(--f-body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:11px 12px}
+.cform textarea{resize:vertical}
+.cform :is(input,select,textarea):focus-visible{outline:2px solid var(--bstar);outline-offset:1px}
+.cform .btn{justify-self:start;padding:12px 22px}
+.cform .btn:disabled{opacity:.6;cursor:default}
+.cform .trap{position:absolute;left:-9999px}
+.cstate:empty{display:none}
+.cstate{font-weight:500}.cstate.bad{color:var(--ha)}.cstate.ok{color:var(--bstar)}
+.cform .note{margin:0}
+.cside{display:grid;gap:14px}
+.cside h2{font-size:24px}
+@media (max-width:760px){.contact-grid{grid-template-columns:1fr;gap:40px}.cform .pair{grid-template-columns:1fr}}

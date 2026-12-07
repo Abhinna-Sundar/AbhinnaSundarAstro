@@ -5,7 +5,7 @@ export async function GET(ctx) {
   const day = d => d.toISOString().slice(0, 10), today = day(new Date());
   const posts = await getCollection('blog', p => !p.data.draft), news = await getCollection('news', s => !s.data.draft);
   const pages = [
-    ...['', 'about/', 'research/', 'projects/', 'writing/', 'travel/'].map(p => [p]),
+    ...['', 'about/', 'research/', 'projects/', 'writing/', 'travel/', 'contact/'].map(p => [p]),
     ['news/', today], ['opportunities/', today],
     ...posts.map(p => [`writing/${p.id}/`, day(p.data.date)]),
     ...news.map(s => [`news/${s.id}/`, day(s.data.date)]),

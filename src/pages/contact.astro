@@ -1,0 +1,68 @@
+---
+// Contact form. Messages are e-mailed by Web3Forms; the access key is in src/data/profile.yaml
+// ("contact_key"). Without a key the live page shows the e-mail address only.
+import Layout from '../layouts/Layout.astro';
+import IconLink from '../components/IconLink.astro';
+import { profile } from '../lib/data.js';
+const key = profile.contact_key;
+const form = key || import.meta.env.DEV;
+const topics = { advice: 'PhD or internship advice', job: 'Job or data science role', research: 'Research or collaboration', talk: 'Talk or outreach invitation', listing: 'Suggest an opening or news story', other: 'Something else' };
+---
+<Layout title="Contact" description={`Get in touch with ${profile.name}: questions about astronomy, PhD positions and internships, research, talks and data science roles.`} current="contact">
+<section><div class="wrap">
+  <div class="page-head">
+    <h1>Contact</h1>
+    <p>Have a question, an idea or an opportunity? Write to me. I read every message.</p>
+  </div>
+  <div class="contact-grid">
+    {form && <form class="cform" id="cform" method="POST" action="https://api.web3forms.com/submit" data-ready={key ? '' : undefined}>
+      <input type="hidden" name="access_key" value={key || ''} />
+      <input type="hidden" name="subject" value="New message from your website" />
+      <input type="hidden" name="from_name" value="Website contact form" />
+      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <div class="pair">
+        <label>Name<input name="name" required maxlength="100" autocomplete="name" /></label>
+        <label>Email<input name="email" type="email" required maxlength="150" autocomplete="email" /></label>
+      </div>
+      <label><span>Affiliation <small>optional</small></span><input name="affiliation" maxlength="150" autocomplete="organization" placeholder="University, school or company" /></label>
+      <label>What are you looking for?<select name="looking_for" required><option value="">Choose one</option>{Object.entries(topics).map(([k, t]) => <option value={t} data-k={k}>{t}</option>)}</select></label>
+      <label>Your message<textarea name="message" rows="7" required maxlength="4000"></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p class="cstate" role="status" aria-live="polite"></p>
+      <p class="note">Your details are used only to answer you. The form is delivered to my inbox by <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Web3Forms</a>.</p>
+    </form>}
+    <div class="cside">
+      <h2>Other ways to reach me</h2>
+      <p><a class="email" href={`mailto:${profile.email}`}>{profile.email}</a></p>
+      <div class="iconlinks">{profile.links.filter(l => ['LinkedIn', 'Instagram', 'GitHub'].includes(l.label)).map(l => <IconLink label={l.label} href={l.url} icon={l.icon} />)}</div>
+    </div>
+  </div>
+</div></section>
+<script>
+  const f = document.getElementById('cform') as HTMLFormElement | null;
+  if (f) {
+    const state = f.querySelector<HTMLElement>('.cstate')!, btn = f.querySelector('button')!;
+    // /contact/?about=advice opens with that topic already chosen
+    const about = new URLSearchParams(location.search).get('about');
+    const opt = [...f.querySelectorAll('option')].find(o => about && o.dataset.k === about);
+    if (opt) opt.selected = true;
+    f.addEventListener('submit', async e => {
+      e.preventDefault();
+      state.className = 'cstate';
+      if (!('ready' in f.dataset)) { state.textContent = 'Preview only: sending starts once the access key is added.'; return; }
+      btn.disabled = true; btn.textContent = 'Sending…'; state.textContent = '';
+      const data = Object.fromEntries(new FormData(f));
+      data.subject = `Website: ${data.looking_for} (${data.name})`;
+      try {
+        const r = await fetch(f.action, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+        const j = await r.json();
+        if (!r.ok || !j.success) throw new Error();
+        f.reset(); state.classList.add('ok'); state.textContent = 'Thank you! Your message has been sent. I will reply by email.';
+      } catch {
+        state.classList.add('bad'); state.textContent = 'Sorry, that did not go through. Please try again, or use the email address on this page.';
+      }
+      btn.disabled = false; btn.textContent = 'Send message';
+    });
+  }
+</script>
+</Layout>

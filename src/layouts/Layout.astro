@@ -10,7 +10,7 @@ const mark = profile.name;
 const page = new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site).href;
 const home = !title;
 const person = { '@context': 'https://schema.org', '@type': 'Person', name: profile.name, url: new URL(url('/'), Astro.site).href, image: new URL(url(profile.photo), Astro.site).href, jobTitle: 'PhD researcher in astrophysics', affiliation: { '@type': 'CollegeOrUniversity', name: 'Heidelberg University' }, knowsAbout: ['Astrophysics', 'Be stars', 'Magellanic Clouds', 'Data science', 'Machine learning'], sameAs: profile.links.map(l => l.url) };
-const nav = [['about','About'],['research','Research'],['projects','Data & ML'],['writing','Writing'],['travel','Travel'],['news','News'],['opportunities','Opportunities']];
+const nav = [['about','About'],['research','Research'],['projects','Data & ML'],['writing','Writing'],['travel','Travel'],['news','News'],['opportunities','Opportunities'],['contact','Contact']];
 ---
 <!doctype html>
 <html lang="en">
