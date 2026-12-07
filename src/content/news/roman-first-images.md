@@ -1,18 +1,20 @@
 ---
-title: "Roman's first images arrive on 7 December"
-date: 2026-12-05
-section: "Coming up"
-description: "NASA will unveil the Nancy Grace Roman Space Telescope's first images in a live stream on Monday 7 December at 21:30 CET."
-image: {"src": "/images/news/roman-launch.jpg", "alt": "Falcon Heavy rocket launching the Nancy Grace Roman Space Telescope", "credit": "NASA/John Kraus", "licence": "Public domain (NASA)", "page": "https://images.nasa.gov/details/NHQ20260830_admin_0004", "caption": "Roman leaves Kennedy Space Center on a Falcon Heavy, 30 August 2026."}
-facts: [["Live", "Mon 7 Dec, 21:30 CET"], ["Launched", "30 August 2026"], ["Science starts", "1 January 2027"]]
-attachments: [{"label": "Watch on NASA Live", "url": "https://www.nasa.gov/live", "kind": "video"}, {"label": "Roman mission page", "url": "https://science.nasa.gov/mission/roman-space-telescope/", "kind": "page"}, {"label": "Community forum, 8 December", "url": "https://asd.gsfc.nasa.gov/roman/comm_forum/", "kind": "page"}]
-sources: [{"label": "NASA: Roman's First Images to be Revealed", "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/", "kind": "page"}, {"label": "NASA Image Library: Roman launch", "url": "https://images.nasa.gov/details/NHQ20260830_admin_0004", "kind": "page"}]
+title: "Roman's first images: a billion stars in one shot"
+date: 2026-12-08
+section: "First light"
+description: "NASA unveiled the Nancy Grace Roman Space Telescope's first seven images on 7 December, including a 10-gigapixel view of the Carina Nebula."
+image: {"src": "/images/news/roman-first-images.jpg", "alt": "Roman Space Telescope mosaic of the Carina Nebula star-forming region", "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)", "licence": "Public domain (NASA)", "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/", "caption": "A billion-pixel mosaic of the Carina Nebula, including the bubble Gum 31, carved out by massive young stars."}
+facts: [["Revealed", "7 December 2026"], ["Largest image", "~10 gigapixels"], ["Science starts", "1 January 2027"]]
+attachments: [{"label": "All seven images", "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/", "kind": "page"}, {"label": "Adopt a pixel", "url": "https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/", "kind": "page"}]
+sources: [{"label": "NASA: Roman releases first images, 7 Dec 2026", "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/", "kind": "page"}, {"label": "NASA: Roman first images", "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/", "kind": "page"}]
 ---
 
-A little over three months after launch, NASA's newest observatory is about to show what it can do. The first images will be presented at the American Geophysical Union meeting in San Francisco at 3:30 p.m. Eastern, which is 21:30 in central Europe, and posted online at the same time.
+A little over three months after launch, NASA's newest observatory has shown what it can do. At the American Geophysical Union meeting in San Francisco, the agency released seven images and one short video from the Nancy Grace Roman Space Telescope, demonstrating the enormous field of view that sets Roman apart from Hubble and Webb.
 
-Roman was built to survey billions of stars and galaxies with a field of view far larger than Hubble's. Its main targets are dark energy, dark matter and planets around other stars.
+The showpiece is a **billion-pixel mosaic of the Carina Nebula**, spanning more than 19,000 light-years and including the wind-blown bubble Gum 31. A mosaic of the **Large Magellanic Cloud**'s crowded core resolves 10 to 15 million stars after 28 hours of imaging in all eight filters. A 28-field mosaic of the **Milky Way's own core** captures roughly 300 million stars in one frame — the kind of survey that used to take many separate pointings.
 
-## If you want to use the data
+Roman also turned its Coronagraph Instrument on the nearby star Beta Carinae, blocking its glare in a short video, and imaged the merging galaxy **Fornax A**, the galaxy cluster **Abell 3128** (the only image with spectra), and the **Orion Nebula**. NASA Administrator Jared Isaacman called the images "the first proof of what it can do."
 
-Commissioning continues for now, and science operations formally begin on 1 January 2027. NASA is holding a virtual community forum on 8 December, 19:00–21:00 CET, about data access and analysis tools. The Roman Science Collaboration is also organising "Roman Rally" events on 14–18 December.
+## What comes next
+
+Commissioning continues, and science operations formally begin on 1 January 2027. Roman is expected to generate about 1.4 terabytes of data per day once surveys are underway, searching for dark energy, dark matter and exoplanets across a sky area far larger than Hubble can cover in one pointing. NASA is also inviting the public to "adopt a pixel" from the first images.
