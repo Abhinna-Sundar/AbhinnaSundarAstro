@@ -1,6 +1,6 @@
 {
  "source": "SciX / NASA ADS",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "citations": 166,
  "h_index": 4,
  "refereed": 5,
@@ -28,17 +28,6 @@
    "citations": 0
   },
   {
-   "title": "Massive stars in the Sloan Digital Sky Survey V: New O2 stars in the Large Magellanic Cloud",
-   "authors": "Roman-Lopes, A., … incl. Samantaray, A.S., et al.",
-   "first": false,
-   "year": 2026,
-   "pub": "Astronomy and Astrophysics, 714, L3",
-   "status": "published",
-   "bibcode": "2026A&A...714L...3R",
-   "url": "https://scixplorer.org/abs/2026A%26A...714L...3R/abstract",
-   "citations": 0
-  },
-  {
    "title": "SDSS-V LVM: Mapping of plasma temperatures in the Lagoon Nebula reveals the origin of long-standing chemical abundance discrepancies",
    "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
    "first": false,
@@ -47,6 +36,17 @@
    "status": "preprint",
    "bibcode": "2026arXiv261040045S",
    "url": "https://scixplorer.org/abs/2026arXiv261040045S/abstract",
+   "citations": 0
+  },
+  {
+   "title": "Massive stars in the Sloan Digital Sky Survey V: New O2 stars in the Large Magellanic Cloud",
+   "authors": "Roman-Lopes, A., … incl. Samantaray, A.S., et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "Astronomy and Astrophysics, 714, L3",
+   "status": "published",
+   "bibcode": "2026A&A...714L...3R",
+   "url": "https://scixplorer.org/abs/2026A%26A...714L...3R/abstract",
    "citations": 0
   },
   {
