@@ -28,17 +28,6 @@
    "citations": 0
   },
   {
-   "title": "SDSS-V LVM: Mapping of plasma temperatures in the Lagoon Nebula reveals the origin of long-standing chemical abundance discrepancies",
-   "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
-   "first": false,
-   "year": 2026,
-   "pub": "arXiv e-prints, arXiv:2610.40045",
-   "status": "preprint",
-   "bibcode": "2026arXiv261040045S",
-   "url": "https://scixplorer.org/abs/2026arXiv261040045S/abstract",
-   "citations": 0
-  },
-  {
    "title": "Massive stars in the Sloan Digital Sky Survey V: New O2 stars in the Large Magellanic Cloud",
    "authors": "Roman-Lopes, A., … incl. Samantaray, A.S., et al.",
    "first": false,
@@ -50,15 +39,15 @@
    "citations": 0
   },
   {
-   "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
-   "authors": "SDSS Collaboration, et al.",
+   "title": "SDSS-V LVM: Mapping of plasma temperatures in the Lagoon Nebula reveals the origin of long-standing chemical abundance discrepancies",
+   "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
    "first": false,
    "year": 2026,
-   "pub": "arXiv e-prints, arXiv:2607.26149",
+   "pub": "arXiv e-prints, arXiv:2610.40045",
    "status": "preprint",
-   "bibcode": "2026arXiv260726149S",
-   "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
-   "citations": 13
+   "bibcode": "2026arXiv261040045S",
+   "url": "https://scixplorer.org/abs/2026arXiv261040045S/abstract",
+   "citations": 0
   },
   {
    "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
@@ -70,6 +59,17 @@
    "bibcode": "2026ApJS..285....9S",
    "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
    "citations": 128
+  },
+  {
+   "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
+   "authors": "SDSS Collaboration, et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "arXiv e-prints, arXiv:2607.26149",
+   "status": "preprint",
+   "bibcode": "2026arXiv260726149S",
+   "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
+   "citations": 13
   },
   {
    "title": "From Astronomy to Astrology: Testing the Illusion of Zodiac-Based Personality Prediction with Machine Learning",
