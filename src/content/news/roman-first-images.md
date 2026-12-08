@@ -2,6 +2,7 @@
 title: "Roman's first images: a billion stars in one shot"
 date: 2026-12-08
 section: "First light"
+lead: true
 description: "NASA unveiled the Nancy Grace Roman Space Telescope's first seven images on 7 December, including a 10-gigapixel view of the Carina Nebula."
 image: {"src": "/images/news/roman-first-images.jpg", "alt": "Roman Space Telescope mosaic of the Carina Nebula star-forming region", "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)", "licence": "Public domain (NASA)", "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/", "caption": "A billion-pixel mosaic of the Carina Nebula, including the bubble Gum 31, carved out by massive young stars."}
 facts: [["Revealed", "7 December 2026"], ["Largest image", "~10 gigapixels"], ["Science starts", "1 January 2027"]]

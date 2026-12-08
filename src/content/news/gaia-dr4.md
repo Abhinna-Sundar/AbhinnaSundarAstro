@@ -2,7 +2,6 @@
 title: "Gaia's fourth data release is here: 2.8 billion sources and 23 new black holes"
 date: 2026-12-02
 section: "Data release"
-lead: true
 description: "ESA has opened Gaia DR4, the dataset the mission was built for: 66 months of observations, about 400 TB, with time series for the first time on this scale."
 image: {"src": "/images/news/gaia-dr4-sky.jpg", "alt": "All-sky colour map of the Milky Way made from Gaia DR4 data, with the Magellanic Clouds at lower right", "credit": "ESA/Gaia/DPAC", "licence": "CC BY-SA 3.0 IGO", "page": "https://www.cosmos.esa.int/web/gaia/dr4-milky-way", "caption": "The whole sky in colour, built from Gaia DR4 measurements."}
 gallery: [{"src": "/images/news/gaia-dr4-black-holes.jpg", "alt": "Infographic of the dormant black holes found in Gaia DR4", "credit": "ESA/Gaia/DPAC. Acknowledgement: Valentin Reichel and Tineke Roegiers", "licence": "CC BY-SA 3.0 IGO", "page": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes", "caption": "The dormant black holes found in Gaia DR4."}]
