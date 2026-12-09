@@ -1,6 +1,16 @@
 [
  {
   "image": null,
+  "id": "nasa-nasas-excite-balloon-mission-ready-for-antarctic-flight",
+  "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+  "date": "2026-12-09T15:37:07.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+  "text": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+  "licence": null
+ },
+ {
+  "image": null,
   "id": "nasa-images",
   "title": "Roman Image Gallery",
   "date": "2026-12-07T23:32:34.000Z",
@@ -436,24 +446,6 @@
   "source": "ESO",
   "url": "https://www.eso.org/public/news/eso2612/",
   "text": "Astronomers have discovered the fastest known star in our galaxy, the Milky Way, orbiting the black hole at its centre. The star, named S301, was detected with the European Southern Observatory’s Very Large Telescope Interferometer (ESO’s VLTI) and reaches speeds of 25 000 km/s as it travels around the four-million-Solar-mass black hole. It comes closer to it than any other observed before, so close that it feels the effects of the black hole’s rotation.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/heic2611a.jpg",
-   "from": "https://cdn.esahubble.org/archives/images/screen/heic2611a.jpg",
-   "page": "https://esahubble.org/images/heic2611a/",
-   "credit": "NASA, ESA, Joseph Olmsted (STScI)"
-  },
-  "id": "esa-hubble-heic2611",
-  "title": "Hubble solves merger mystery from Milky Way’s early years",
-  "date": "2026-08-17T15:00:00.000Z",
-  "source": "ESA/Hubble",
-  "url": "https://esahubble.org/news/heic2611/",
-  "text": "Our home galaxy, the Milky Way, grew to its current size in part by consuming smaller galaxies. Now, new data from the NASA/ESA Hubble Space Telescope show definitive evidence of a dwarf galaxy merging with the young Milky Way galaxy in the earliest phases of its evolution. This finding extends our knowledge of our galaxy’s history 1.8 billion years farther back in time than before.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
