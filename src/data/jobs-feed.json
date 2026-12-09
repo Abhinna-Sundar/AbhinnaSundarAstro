@@ -1,15 +1,5 @@
 [
  {
-  "id": "eas-2238",
-  "title": "Kavli–Newnham Cecilia Payne-Gaposchkin Postgraduate Studentships at the KICC, University of Cambridge",
-  "org": "",
-  "host": "ast.cam.ac.uk",
-  "place": "United Kingdom",
-  "deadline": "2026-12-08",
-  "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2238",
-  "source": "EAS"
- },
- {
   "id": "inspire-3222096",
   "title": "Multiple PhD Positions in Theoretical Particle Physics, Cosmology, and Astroparticle Physics",
   "org": "Astrocent Institute",
@@ -93,6 +83,15 @@
   "deadline": "2027-01-03",
   "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2259",
   "source": "EAS"
+ },
+ {
+  "id": "inspire-3239308",
+  "title": "PhD Studentship: Understanding the Largest Structures in the Universe",
+  "org": "University of Lancashire",
+  "place": "Europe",
+  "deadline": "2027-01-03",
+  "url": "https://inspirehep.net/jobs/3239308",
+  "source": "INSPIRE"
  },
  {
   "id": "inspire-3220300",
