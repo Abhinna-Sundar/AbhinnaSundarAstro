@@ -1,5 +1,15 @@
 [
  {
+  "image": null,
+  "id": "nasa-nasas-roman-completes-orbital-insertion-burn-arrives-at-l2",
+  "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
+  "date": "2026-12-11T18:19:04.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+  "text": "NASA’s Nancy Grace Roman Space Telescope has officially arrived at its operational orbit around the second Sun-Earth Lagrange point (L2).",
+  "licence": null
+ },
+ {
   "image": {
    "src": "/images/remote/news/eso2615a.jpg",
    "from": "https://cdn.eso.org/images/screen/eso2615a.jpg",
@@ -440,15 +450,5 @@
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
   }
- },
- {
-  "image": null,
-  "id": "sdss-new-planetarium-film",
-  "title": "New Planetarium Film “Mapping the Hidden Universe” Takes Audiences Inside the Sloan Digital Sky Survey",
-  "date": "2026-08-28T20:14:53.000Z",
-  "source": "SDSS",
-  "url": "https://www.sdss.org/new-planetarium-film/",
-  "text": "",
-  "licence": null
  }
 ]
