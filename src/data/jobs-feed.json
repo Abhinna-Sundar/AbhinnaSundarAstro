@@ -1,14 +1,5 @@
 [
  {
-  "id": "inspire-3222096",
-  "title": "Multiple PhD Positions in Theoretical Particle Physics, Cosmology, and Astroparticle Physics",
-  "org": "Astrocent Institute",
-  "place": "Europe",
-  "deadline": "2026-12-10",
-  "url": "https://inspirehep.net/jobs/3222096",
-  "source": "INSPIRE"
- },
- {
   "id": "inspire-3229756",
   "title": "PhD position in AI-based Newtonian-Noise mitigation for the Einstein Telescope",
   "org": "U. Siegen",
@@ -123,12 +114,31 @@
   "source": "EAS"
  },
  {
+  "id": "eas-2262",
+  "title": "PhD positions in Prague: theory and observations",
+  "org": "",
+  "host": "matfyz.cuni.cz",
+  "place": "Czechia",
+  "deadline": "2027-01-15",
+  "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2262",
+  "source": "EAS"
+ },
+ {
   "id": "inspire-3218252",
   "title": "PhD Positions in Theoretical Developments for searches of high frequency Gravitational Waves. Funded by ERC.",
   "org": "Barcelona, IFAE",
   "place": "Europe",
   "deadline": "2027-01-15",
   "url": "https://inspirehep.net/jobs/3218252",
+  "source": "INSPIRE"
+ },
+ {
+  "id": "inspire-3222096",
+  "title": "Multiple PhD Positions in Theoretical Particle Physics, Cosmology, and Astroparticle Physics",
+  "org": "Astrocent Institute",
+  "place": "Europe",
+  "deadline": "2027-01-15",
+  "url": "https://inspirehep.net/jobs/3222096",
   "source": "INSPIRE"
  },
  {
@@ -147,6 +157,15 @@
   "place": "Europe",
   "deadline": "2027-01-15",
   "url": "https://inspirehep.net/jobs/3237211",
+  "source": "INSPIRE"
+ },
+ {
+  "id": "inspire-3241199",
+  "title": "PhD positions - theory and observations",
+  "org": "Charles U. / ASCR, Prague",
+  "place": "Europe",
+  "deadline": "2027-01-15",
+  "url": "https://inspirehep.net/jobs/3241199",
   "source": "INSPIRE"
  },
  {
