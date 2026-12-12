@@ -1,6 +1,26 @@
 [
  {
   "image": null,
+  "id": "nasa-gaia-14-ab-b",
+  "title": "Gaia-14 AB b",
+  "date": "2026-12-11T23:31:19.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/exoplanet-catalog/gaia-14-ab-b/",
+  "text": "Gaia-14 AB b is a gas giant exoplanet that orbits a -type star. Its mass is 20.3 Jupiters, it takes 3.7 years to complete one orbit of its star, and is 0.0336 AU from its star. Its discovery was announced in 2026.",
+  "licence": null
+ },
+ {
+  "image": null,
+  "id": "nasa-pds-70-e",
+  "title": "PDS 70 e",
+  "date": "2026-12-11T23:31:19.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/exoplanet-catalog/pds-70-e/",
+  "text": "PDS 70 e is a gas giant exoplanet that orbits a K-type star. Its mass is 9.2 Jupiters, it takes 2.4 years to complete one orbit of its star, and is 1.761 AU from its star. Its discovery was announced in 2026.",
+  "licence": null
+ },
+ {
+  "image": null,
   "id": "nasa-nasas-roman-completes-orbital-insertion-burn-arrives-at-l2",
   "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
   "date": "2026-12-11T18:19:04.000Z",
@@ -410,42 +430,6 @@
   "source": "NOIRLab",
   "url": "https://noirlab.edu/public/news/noirlab2622/",
   "text": "An international team of astronomers has discovered the most distant progenitor to a galaxy supercluster ever. The discovery supports existing theories of how galaxy clusters evolve, and reveals how they are connected to the larger cosmic web. The study relies largely on data from the ODIN survey, conducted with the U.S. Department of Energy-fabricated Dark Energy Camera on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope in Chile.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/heic2612a.jpg",
-   "from": "https://cdn.esahubble.org/archives/images/screen/heic2612a.jpg",
-   "page": "https://esahubble.org/images/heic2612a/",
-   "credit": "NASA, ESA, STScI, A. Sánchez-Lavega (University of the Basque Country), A. Simon (NASA-GSFC), M. Wong (UC Berkeley); Image Processing: A. Pagan (STScI)"
-  },
-  "id": "esa-hubble-heic2612",
-  "title": "Hubble tracks new decagon encircling Saturn’s south pole",
-  "date": "2026-09-02T18:00:00.000Z",
-  "source": "ESA/Hubble",
-  "url": "https://esahubble.org/news/heic2612/",
-  "text": "Recent observations with the NASA/ESA Hubble Space Telescope have revealed a giant, evolving 10-sided atmospheric wave encircling Saturn’s south pole. This discovery marks the first time a large regular-sided jet pattern has been observed in the planet’s southern hemisphere. The feature appears remarkably similar to Saturn’s famous hexagon at its northern pole, but is also distinctly different, suggesting scientists may be witnessing a new atmospheric phenomenon develop on the iconic gas giant.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/noirlab2621a.jpg",
-   "from": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2621a.jpg",
-   "page": "https://noirlab.edu/public/images/noirlab2621a/",
-   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)"
-  },
-  "id": "noirlab-noirlab2621",
-  "title": "Hawai‘i Students Name Image of Glittering Galaxy Pair Nā ʻUhane Māhoe Huki Pū i ke Ola",
-  "date": "2026-09-01T18:00:00.000Z",
-  "source": "NOIRLab",
-  "url": "https://noirlab.edu/public/news/noirlab2621/",
-  "text": "Nā ʻUhane Māhoe Huki Pū i ke Ola is the Hawaiian name given to this image of NGC 7253 — a pair of spiral galaxies caught in each other’s gravity. Captured by the Gemini North telescope on Maunakea in Hawai‘i, this image created a spectacular symbolic display for this year’s interns participating in Project Hōkūlani.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
