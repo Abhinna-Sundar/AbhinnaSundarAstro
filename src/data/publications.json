@@ -1,7 +1,7 @@
 {
  "source": "SciX / NASA ADS",
  "updated": "2026-12-13",
- "citations": 165,
+ "citations": 164,
  "h_index": 4,
  "refereed": 5,
  "papers": [
@@ -124,7 +124,7 @@
    "status": "published",
    "bibcode": "2024AJ....167..247B",
    "url": "https://scixplorer.org/abs/2024AJ....167..247B/abstract",
-   "citations": 17
+   "citations": 16
   },
   {
    "title": "Solar Flare Catalogue from 3 Years of Chandrayaan-2 XSM Observations",
