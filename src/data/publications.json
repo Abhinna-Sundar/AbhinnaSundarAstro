@@ -105,17 +105,6 @@
    "citations": 0
   },
   {
-   "title": "VizieR Online Data Catalog: Variable stars in the NIR in nearby galaxies. I. (Bhardwaj+, 2024)",
-   "authors": "Bhardwaj, A., … incl. Samantaray, A.S., et al.",
-   "first": false,
-   "year": 2024,
-   "pub": "VizieR Online Data Catalog, 516, J/AJ/167/247",
-   "status": "other",
-   "bibcode": "2024yCat..51670247B",
-   "url": "https://scixplorer.org/abs/2024yCat..51670247B/abstract",
-   "citations": 0
-  },
-  {
    "title": "AstroSat observations of interacting galaxies NGC 7469 and IC 5283",
    "authors": "Samantaray, A. S., et al.",
    "first": true,
@@ -136,17 +125,6 @@
    "bibcode": "2024AJ....167..247B",
    "url": "https://scixplorer.org/abs/2024AJ....167..247B/abstract",
    "citations": 16
-  },
-  {
-   "title": "VizieR Online Data Catalog: AstroSat photometry of NGC 7469/IC 5283 SFRs (Samantaray+, 2024)",
-   "authors": "Samantaray, A. S., et al.",
-   "first": true,
-   "year": 2024,
-   "pub": "VizieR Online Data Catalog, 368, J/A+A/686/A241",
-   "status": "other",
-   "bibcode": "2024yCat..36860241S",
-   "url": "https://scixplorer.org/abs/2024yCat..36860241S/abstract",
-   "citations": 0
   },
   {
    "title": "Solar Flare Catalogue from 3 Years of Chandrayaan-2 XSM Observations",

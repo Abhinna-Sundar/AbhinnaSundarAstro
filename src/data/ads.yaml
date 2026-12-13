@@ -4,4 +4,6 @@
 # https://scixplorer.org/user/libraries/-Ye_Q6HtQquk04SDE0tEtA
 library: "-Ye_Q6HtQquk04SDE0tEtA"
 # Bibcodes to hide even if they are in the library.
-exclude: []
+# (VizieR Online Data Catalog entries: these are just the data tables for
+# papers already listed separately, so they'd otherwise show up twice.)
+exclude: ["2024yCat..51670247B", "2024yCat..36860241S"]
