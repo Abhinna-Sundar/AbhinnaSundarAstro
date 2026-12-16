@@ -1,6 +1,16 @@
 [
  {
   "image": null,
+  "id": "nasa-nasas-hubble-catches-an-exploding-star",
+  "title": "NASA’s Hubble Catches an Exploding Star",
+  "date": "2026-12-16T13:06:22.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+  "text": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+  "licence": null
+ },
+ {
+  "image": null,
   "id": "nasa-gaia-14-ab-b",
   "title": "Gaia-14 AB b",
   "date": "2026-12-11T23:31:19.000Z",
@@ -412,24 +422,6 @@
   "source": "ESA/Webb",
   "url": "https://esawebb.org/news/weic2619/",
   "text": "This starry view of the nearby star-forming region IC 348 is one of the largest images from the NASA/ESA/CSA James Webb Space Telescope released to the public so far. Using Webb, astronomers searched IC 348 for brown dwarfs, which are less massive than the smallest stars. The researchers discovered brown dwarfs just twice the mass of Jupiter, bringing the study of these curious objects into a new mass range.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/noirlab2622b.jpg",
-   "from": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2622b.jpg",
-   "page": "https://noirlab.edu/public/images/noirlab2622b/",
-   "credit": "CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), M. Zamani & D. de Martin (NSF NOIRLab)"
-  },
-  "id": "noirlab-noirlab2622",
-  "title": "Extremely Massive Galaxy Proto-Supercluster Smashes Distance Records",
-  "date": "2026-09-08T17:00:00.000Z",
-  "source": "NOIRLab",
-  "url": "https://noirlab.edu/public/news/noirlab2622/",
-  "text": "An international team of astronomers has discovered the most distant progenitor to a galaxy supercluster ever. The discovery supports existing theories of how galaxy clusters evolve, and reveals how they are connected to the larger cosmic web. The study relies largely on data from the ODIN survey, conducted with the U.S. Department of Energy-fabricated Dark Energy Camera on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope in Chile.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
