@@ -124,15 +124,6 @@
   "source": "INSPIRE"
  },
  {
-  "id": "inspire-3229811",
-  "title": "PhD opportunities in cosmology",
-  "org": "Ariel U.",
-  "place": "Middle East",
-  "deadline": "2027-01-15",
-  "url": "https://inspirehep.net/jobs/3229811",
-  "source": "INSPIRE"
- },
- {
   "id": "inspire-3237211",
   "title": "PhD position in Cosmology",
   "org": "U. Geneva",
@@ -149,6 +140,16 @@
   "deadline": "2027-01-15",
   "url": "https://inspirehep.net/jobs/3241199",
   "source": "INSPIRE"
+ },
+ {
+  "id": "eas-2264",
+  "title": "PhD Positions in Trinity College Dublin, Ireland, in Exoplanet Atmospheres",
+  "org": "",
+  "host": "tcd.ie",
+  "place": "Ireland",
+  "deadline": "2027-01-16",
+  "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2264",
+  "source": "EAS"
  },
  {
   "id": "eas-2242",
@@ -178,6 +179,15 @@
   "deadline": "2027-02-01",
   "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2249",
   "source": "EAS"
+ },
+ {
+  "id": "inspire-3229811",
+  "title": "PhD opportunities in cosmology",
+  "org": "Ariel U.",
+  "place": "Middle East",
+  "deadline": "2027-02-28",
+  "url": "https://inspirehep.net/jobs/3229811",
+  "source": "INSPIRE"
  },
  {
   "id": "inspire-3234297",
