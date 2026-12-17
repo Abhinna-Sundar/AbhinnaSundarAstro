@@ -1,5 +1,23 @@
 [
  {
+  "image": {
+   "src": "/images/remote/news/noirlab2632a.jpg",
+   "from": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2632a.jpg",
+   "page": "https://noirlab.edu/public/images/noirlab2632a/",
+   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick"
+  },
+  "id": "noirlab-noirlab2632",
+  "title": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+  "date": "2026-12-16T16:00:00.000Z",
+  "source": "NOIRLab",
+  "url": "https://noirlab.edu/public/news/noirlab2632/",
+  "text": "Using the Gemini South telescope in Chile, an international team of astronomers has discovered the most chemically pristine galaxy ever. Named UMP-DLA-1, this galaxy has a chemical composition consisting almost entirely of hydrogen and helium created in the Big Bang. This makes it the first galaxy of a brand-new category that can be probed to study how stars form in such chemically primitive environments.",
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ },
+ {
   "image": null,
   "id": "nasa-nasas-hubble-catches-an-exploding-star",
   "title": "NASA’s Hubble Catches an Exploding Star",
@@ -404,24 +422,6 @@
   "source": "ESA/Webb",
   "url": "https://esawebb.org/news/weic2618/",
   "text": "In the early history of our Solar System, a Mars-sized object called Theia smashed into the infant Earth, vapourising massive amounts of rock and blasting it into space. Some of that material coalesced into the Moon. Astronomers have now used the NASA/ESA/CSA James Webb Space Telescope to examine a class of young stellar systems that show signs of similar upheavals, providing clues to the amount of energy in their collisions. The results offer insights into the composition and evolution of these chaotic systems.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/weic2619a.jpg",
-   "from": "https://cdn.esawebb.org/archives/images/screen/weic2619a.jpg",
-   "page": "https://esawebb.org/images/weic2619a/",
-   "credit": "ESA/Webb, NASA, CSA, K. Luhman, C. Alves De Oliveira, M. Zamani (ESA/Webb)"
-  },
-  "id": "esa-webb-weic2619",
-  "title": "Webb reveals stunning panorama of star formation",
-  "date": "2026-09-15T14:00:00.000Z",
-  "source": "ESA/Webb",
-  "url": "https://esawebb.org/news/weic2619/",
-  "text": "This starry view of the nearby star-forming region IC 348 is one of the largest images from the NASA/ESA/CSA James Webb Space Telescope released to the public so far. Using Webb, astronomers searched IC 348 for brown dwarfs, which are less massive than the smallest stars. The researchers discovered brown dwarfs just twice the mass of Jupiter, bringing the study of these curious objects into a new mass range.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
