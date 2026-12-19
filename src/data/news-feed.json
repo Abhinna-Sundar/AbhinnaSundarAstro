@@ -1,6 +1,42 @@
 [
  {
   "image": {
+   "src": "/images/remote/news/weic2623a.jpg",
+   "from": "https://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
+   "page": "https://esawebb.org/images/weic2623a/",
+   "credit": "NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), S. Tacchella (Cambridge), H. Übler (MPE), R. Maiolino (Cambridge), B. Johnson (CfA), M. Rieke (University of Arizona), D. Eisenstein (CfA), JADES Collaboration, GA-NIFS"
+  },
+  "id": "esa-webb-weic2623",
+  "title": "Evidence stacks up: Webb details some of first stars to form",
+  "date": "2026-12-18T13:00:00.000Z",
+  "source": "ESA/Webb",
+  "url": "https://esawebb.org/news/weic2623/",
+  "text": "Astronomers have long theorised that vast, “leftover” primordial gas clouds — made of hydrogen and helium — hung out, undisturbed, for hundreds of millions of years after the big bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ },
+ {
+  "image": {
+   "src": "/images/remote/news/eso2616a.jpg",
+   "from": "https://cdn.eso.org/images/screen/eso2616a.jpg",
+   "page": "https://www.eso.org/public/images/eso2616a/",
+   "credit": "DESI"
+  },
+  "id": "eso-eso2616",
+  "title": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+  "date": "2026-12-18T11:00:00.000Z",
+  "source": "ESO",
+  "url": "https://www.eso.org/public/news/eso2616/",
+  "text": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got its chemical pattern is a mystery.",
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ },
+ {
+  "image": {
    "src": "/images/remote/news/noirlab2632a.jpg",
    "from": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2632a.jpg",
    "page": "https://noirlab.edu/public/images/noirlab2632a/",
@@ -386,42 +422,6 @@
   "source": "ESA/Webb",
   "url": "https://esawebb.org/news/weic2620/",
   "text": "A technicolor dreamscape is revealed in this new image from the NASA/ESA/CSA James Webb Space Telescope. It portrays a stellar nursery known as NGC 7129, a nebula that holds numerous protostars and stars within its fields of gas and dust. Webb captured infrared light, which pierces through the dense matter that scatters or absorbs other types of light. This region, rife with stellar objects in different stages of their lives, offers an opportunity to explore how stars shape their surrounding environment.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/heic2613a.jpg",
-   "from": "https://cdn.esahubble.org/archives/images/screen/heic2613a.jpg",
-   "page": "https://esahubble.org/images/heic2613a/",
-   "credit": "NASA, ESA, L. Hustak (STScI)"
-  },
-  "id": "esa-hubble-heic2613",
-  "title": "Suspected second-generation planet solves Hubble cold case",
-  "date": "2026-10-05T15:00:00.000Z",
-  "source": "ESA/Hubble",
-  "url": "https://esahubble.org/news/heic2613/",
-  "text": "For more than a quarter century, unidentified chemical signatures from a white dwarf star have lain dormant in the archive of the NASA/ESA Hubble Space Telescope, until diligent sleuthing by a young astronomer revealed something extraordinary: high amounts of the element niobium, and other unusual chemical abundances, indicating a potential second-generation planet orbiting the white dwarf. While a handful of planets have been identified orbiting white dwarfs, this is the first candidate with the hallmarks of a planet that formed from material related to a star’s death, rather than its birth. The discovery proposes a fascinating new area of future research and highlights the intriguing concept that stars could have an extended second act hosting new planets long after the fuel of their primary “lifetime” runs out.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/weic2618a.jpg",
-   "from": "https://cdn.esawebb.org/archives/images/screen/weic2618a.jpg",
-   "page": "https://esawebb.org/images/weic2618a/",
-   "credit": "NASA, ESA, CSA, J. Olmsted (STScI)"
-  },
-  "id": "esa-webb-weic2618",
-  "title": "Webb provides crash course on planet-shattering collisions",
-  "date": "2026-10-01T14:00:00.000Z",
-  "source": "ESA/Webb",
-  "url": "https://esawebb.org/news/weic2618/",
-  "text": "In the early history of our Solar System, a Mars-sized object called Theia smashed into the infant Earth, vapourising massive amounts of rock and blasting it into space. Some of that material coalesced into the Moon. Astronomers have now used the NASA/ESA/CSA James Webb Space Telescope to examine a class of young stellar systems that show signs of similar upheavals, providing clues to the amount of energy in their collisions. The results offer insights into the composition and evolution of these chaotic systems.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
