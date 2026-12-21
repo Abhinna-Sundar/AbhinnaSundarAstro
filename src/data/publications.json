@@ -1,7 +1,7 @@
 {
  "source": "SciX / NASA ADS",
- "updated": "2026-12-14",
- "citations": 166,
+ "updated": "2026-12-21",
+ "citations": 168,
  "h_index": 4,
  "refereed": 5,
  "papers": [
@@ -50,17 +50,6 @@
    "citations": 0
   },
   {
-   "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
-   "authors": "SDSS Collaboration, et al.",
-   "first": false,
-   "year": 2026,
-   "pub": "The Astrophysical Journal Supplement Series, 285, 9",
-   "status": "published",
-   "bibcode": "2026ApJS..285....9S",
-   "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
-   "citations": 127
-  },
-  {
    "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
    "authors": "SDSS Collaboration, et al.",
    "first": false,
@@ -70,6 +59,17 @@
    "bibcode": "2026arXiv260726149S",
    "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
    "citations": 13
+  },
+  {
+   "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
+   "authors": "SDSS Collaboration, et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "The Astrophysical Journal Supplement Series, 285, 9",
+   "status": "published",
+   "bibcode": "2026ApJS..285....9S",
+   "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
+   "citations": 129
   },
   {
    "title": "From Astronomy to Astrology: Testing the Illusion of Zodiac-Based Personality Prediction with Machine Learning",
@@ -124,7 +124,7 @@
    "status": "published",
    "bibcode": "2024AJ....167..247B",
    "url": "https://scixplorer.org/abs/2024AJ....167..247B/abstract",
-   "citations": 17
+   "citations": 16
   },
   {
    "title": "Solar Flare Catalogue from 3 Years of Chandrayaan-2 XSM Observations",
@@ -135,7 +135,7 @@
    "status": "published",
    "bibcode": "2024SoPh..299....8V",
    "url": "https://scixplorer.org/abs/2024SoPh..299....8V/abstract",
-   "citations": 7
+   "citations": 8
   },
   {
    "title": "Star formation in NGC 7469/IC 5283 interacting galaxies",
