@@ -1,5 +1,15 @@
 [
  {
+  "image": null,
+  "id": "sdss-new-map-solves-old-mystery",
+  "title": "New map solves old mystery",
+  "date": "2026-12-21T19:44:42.000Z",
+  "source": "SDSS",
+  "url": "https://www.sdss.org/new-map-solves-old-mystery/",
+  "text": "",
+  "licence": null
+ },
+ {
   "image": {
    "src": "/images/remote/news/weic2623a.jpg",
    "from": "https://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
@@ -404,24 +414,6 @@
   "source": "NOIRLab",
   "url": "https://noirlab.edu/public/news/noirlab2624/",
   "text": "The Gemini North telescope located on Maunakea in Hawai‘i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous “firework” filaments are not smooth streaks, but chains of tiny knots.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/weic2620a.jpg",
-   "from": "https://cdn.esawebb.org/archives/images/screen/weic2620a.jpg",
-   "page": "https://esawebb.org/images/weic2620a/",
-   "credit": "NASA, ESA, CSA, STScI; Image Processing: A. Pagan (STScI)"
-  },
-  "id": "esa-webb-weic2620",
-  "title": "Webb captures commotion from nebula’s stellar jets",
-  "date": "2026-10-06T13:00:00.000Z",
-  "source": "ESA/Webb",
-  "url": "https://esawebb.org/news/weic2620/",
-  "text": "A technicolor dreamscape is revealed in this new image from the NASA/ESA/CSA James Webb Space Telescope. It portrays a stellar nursery known as NGC 7129, a nebula that holds numerous protostars and stars within its fields of gas and dust. Webb captured infrared light, which pierces through the dense matter that scatters or absorbs other types of light. This region, rife with stellar objects in different stages of their lives, offers an opportunity to explore how stars shape their surrounding environment.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
