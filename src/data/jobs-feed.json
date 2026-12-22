@@ -170,6 +170,24 @@
   "source": "INSPIRE"
  },
  {
+  "id": "inspire-3245552",
+  "title": "IOP Gravitational Physics Group Annual Thesis Prize 2026",
+  "org": "IOP, London",
+  "place": "Europe",
+  "deadline": "2027-01-15",
+  "url": "https://inspirehep.net/jobs/3245552",
+  "source": "INSPIRE"
+ },
+ {
+  "id": "inspire-3246012",
+  "title": "PhD position in cosmology",
+  "org": "U. Geneva",
+  "place": "Europe",
+  "deadline": "2027-01-15",
+  "url": "https://inspirehep.net/jobs/3246012",
+  "source": "INSPIRE"
+ },
+ {
   "id": "eas-2264",
   "title": "PhD Positions in Trinity College Dublin, Ireland, in Exoplanet Atmospheres",
   "org": "",
@@ -178,6 +196,15 @@
   "deadline": "2027-01-16",
   "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2264",
   "source": "EAS"
+ },
+ {
+  "id": "inspire-3246015",
+  "title": "2027 Panofsky Fellowship",
+  "org": "Stanford U.",
+  "place": "North America",
+  "deadline": "2027-01-20",
+  "url": "https://inspirehep.net/jobs/3246015",
+  "source": "INSPIRE"
  },
  {
   "id": "eas-2242",
@@ -224,6 +251,15 @@
   "place": "Europe",
   "deadline": "2027-02-28",
   "url": "https://inspirehep.net/jobs/3234297",
+  "source": "INSPIRE"
+ },
+ {
+  "id": "inspire-3245555",
+  "title": "Expressions of interest for a Doctoral position",
+  "org": "Rome III U.",
+  "place": "Europe",
+  "deadline": "2027-04-11",
+  "url": "https://inspirehep.net/jobs/3245555",
   "source": "INSPIRE"
  }
 ]
