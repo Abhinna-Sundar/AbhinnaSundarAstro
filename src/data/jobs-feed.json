@@ -1,13 +1,12 @@
 [
  {
-  "id": "eas-2256",
-  "title": "PhD positions at the Cosmic Dawn Center, Niels Bohr Institute, University of Copenhagen",
-  "org": "",
-  "host": "ku.dk",
-  "place": "Denmark",
-  "deadline": "2026-12-22",
-  "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2256",
-  "source": "EAS"
+  "id": "inspire-3246532",
+  "title": "PhD Opportunities in Theoretical and Experimental Physics",
+  "org": "Aliah U.",
+  "place": "Asia",
+  "deadline": "2026-12-24",
+  "url": "https://inspirehep.net/jobs/3246532",
+  "source": "INSPIRE"
  },
  {
   "id": "inspire-3204632",
@@ -124,6 +123,15 @@
   "source": "INSPIRE"
  },
  {
+  "id": "inspire-3246543",
+  "title": "Doctoral Supervision in Particle Physics, Astroparticles and Cosmology",
+  "org": "Madrid, IFT / Madrid, Autonoma U.",
+  "place": "Europe",
+  "deadline": "2027-01-12",
+  "url": "https://inspirehep.net/jobs/3246543",
+  "source": "INSPIRE"
+ },
+ {
   "id": "eas-2262",
   "title": "PhD positions in Prague: theory and observations",
   "org": "",
@@ -234,6 +242,15 @@
   "deadline": "2027-02-01",
   "url": "https://eas.unige.ch/jobs.jsp?type=phd&id=2249",
   "source": "EAS"
+ },
+ {
+  "id": "inspire-3246527",
+  "title": "PhD position in cryogenic microwave engineering and observational cosmology",
+  "org": "Iceland U.",
+  "place": "Europe",
+  "deadline": "2027-02-12",
+  "url": "https://inspirehep.net/jobs/3246527",
+  "source": "INSPIRE"
  },
  {
   "id": "inspire-3229811",
