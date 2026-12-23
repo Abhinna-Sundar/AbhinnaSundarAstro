@@ -1,6 +1,16 @@
 [
  {
   "image": null,
+  "id": "nasa-nasas-roman-coronagraph-achieves-key-goal",
+  "title": "NASA’s Roman Coronagraph Achieves Key Goal",
+  "date": "2026-12-22T18:11:58.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+  "text": "The Coronagraph Instrument on NASA’s Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor of more than 10 million. This surpasses the minimum level of achievement required by the agency…",
+  "licence": null
+ },
+ {
+  "image": null,
   "id": "sdss-new-map-solves-old-mystery",
   "title": "New map solves old mystery",
   "date": "2026-12-21T19:44:42.000Z",
@@ -396,24 +406,6 @@
   "source": "ESA/Webb",
   "url": "https://esawebb.org/news/weic2621/",
   "text": "First discovered in 2007, fast radio bursts are enigmatic, millisecond-long flashes of radio emission from the distant Universe. Their origin remains uncertain, particularly since most are seen once and never again. Astronomers using the NASA/ESA/CSA James Webb Space Telescope have pinpointed the host galaxy of the most distant fast radio burst (FRB) seen to date. Their finding has implications for what kind of energetic event creates these bursts.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/noirlab2624a.jpg",
-   "from": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2624a.jpg",
-   "page": "https://noirlab.edu/public/images/noirlab2624a/",
-   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA Acknowledgment: PI: T. Cunningham (Center for Astrophysics — Harvard & Smithsonian) Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)"
-  },
-  "id": "noirlab-noirlab2624",
-  "title": "Gemini North Reveals Pearl-Like Knots in the Remnant of a Supernova Witnessed in the Year 1181",
-  "date": "2026-10-06T16:00:00.000Z",
-  "source": "NOIRLab",
-  "url": "https://noirlab.edu/public/news/noirlab2624/",
-  "text": "The Gemini North telescope located on Maunakea in Hawai‘i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous “firework” filaments are not smooth streaks, but chains of tiny knots.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
