@@ -1,7 +1,7 @@
 {
  "source": "SciX / NASA ADS",
- "updated": "2026-12-21",
- "citations": 168,
+ "updated": "2026-12-24",
+ "citations": 167,
  "h_index": 4,
  "refereed": 5,
  "papers": [
@@ -58,7 +58,7 @@
    "status": "published",
    "bibcode": "2026ApJS..285....9S",
    "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
-   "citations": 129
+   "citations": 128
   },
   {
    "title": "From Astronomy to Astrology: Testing the Illusion of Zodiac-Based Personality Prediction with Machine Learning",
