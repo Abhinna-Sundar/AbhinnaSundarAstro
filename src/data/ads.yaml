@@ -5,5 +5,9 @@
 library: "-Ye_Q6HtQquk04SDE0tEtA"
 # Bibcodes to hide even if they are in the library.
 # (VizieR Online Data Catalog entries: these are just the data tables for
-# papers already listed separately, so they'd otherwise show up twice.)
-exclude: ["2024yCat..51670247B", "2024yCat..36860241S"]
+# papers already listed separately, so they'd otherwise show up twice.
+# 2026arXiv261040045S: the Lagoon Nebula plasma-temperatures paper is
+# accepted at ApJ, but ADS still only has the old arXiv-only record for it;
+# hidden here and tracked manually below until ADS adds the published one —
+# then remove both this line and the manual-papers.yaml entry.)
+exclude: ["2024yCat..51670247B", "2024yCat..36860241S", "2026arXiv261040045S"]
