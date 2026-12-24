@@ -1,6 +1,29 @@
 [
  {
   "image": null,
+  "id": "esa-hubble-heic2615",
+  "title": "Hubble spots host star stripping planet’s atmosphere",
+  "date": "2026-12-24T10:00:00.000Z",
+  "source": "ESA/Hubble",
+  "url": "https://esahubble.org/news/heic2615/",
+  "text": "Young planets outside our Solar System, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using the NASA/ESA Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ },
+ {
+  "image": null,
+  "id": "nasa-nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+  "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+  "date": "2026-12-24T10:00:00.000Z",
+  "source": "NASA",
+  "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+  "text": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+  "licence": null
+ },
+ {
+  "image": null,
   "id": "nasa-nasas-roman-coronagraph-achieves-key-goal",
   "title": "NASA’s Roman Coronagraph Achieves Key Goal",
   "date": "2026-12-22T18:11:58.000Z",
@@ -378,34 +401,6 @@
   "source": "NOIRLab",
   "url": "https://noirlab.edu/public/news/noirlab2625/",
   "text": "Two years ago this month, NSF–DOE Vera C. Rubin Observatory’s engineering test camera, named the LSST Commissioning Camera (ComCam), began capturing images of the sky to prepare for the revolutionary Legacy Survey of Space and Time, which began earlier this year. This image featuring the head of the Seagull Nebula was one of many ComCam images that led to the success of Rubin First Look and helped to document the observatory’s excellent performance.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": null,
-  "id": "sdss-firmament",
-  "title": "Firmament: New Exhibition Blends Art and Astrophysics Using 19th-Century Cyanotype and Modern Star Plates",
-  "date": "2026-10-09T23:04:57.000Z",
-  "source": "SDSS",
-  "url": "https://www.sdss.org/firmament/",
-  "text": "",
-  "licence": null
- },
- {
-  "image": {
-   "src": "/images/remote/news/weic2621a.jpg",
-   "from": "https://cdn.esawebb.org/archives/images/screen/weic2621a.jpg",
-   "page": "https://esawebb.org/images/weic2621a/",
-   "credit": "NASA, ESA, CSA, STScI, T. Nanayakkara (USYD). Image Processing: J. DePasquale (STScI)"
-  },
-  "id": "esa-webb-weic2621",
-  "title": "Webb measures distance to farthest fast radio burst, suggesting origin",
-  "date": "2026-10-08T18:00:00.000Z",
-  "source": "ESA/Webb",
-  "url": "https://esawebb.org/news/weic2621/",
-  "text": "First discovered in 2007, fast radio bursts are enigmatic, millisecond-long flashes of radio emission from the distant Universe. Their origin remains uncertain, particularly since most are seen once and never again. Astronomers using the NASA/ESA/CSA James Webb Space Telescope have pinpointed the host galaxy of the most distant fast radio burst (FRB) seen to date. Their finding has implications for what kind of energetic event creates these bursts.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
