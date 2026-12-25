@@ -30,8 +30,8 @@ const fmt = (d, opt) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', {
   </div>
 
   <ul class="jobs">
-    {all.map(x => (
-      <li data-kind={x.kind} data-deadline={x.deadline}>
+    {all.map((x, i) => (
+      <li class="reveal" style={`transition-delay:${(i % 6) * 60}ms`} data-kind={x.kind} data-deadline={x.deadline}>
         <div class="by">{x.deadline ? <><b>{fmt(x.deadline, { day: 'numeric', month: 'short' })}</b><span data-left>{x.deadline.slice(0, 4)}</span></> : <span>Deadline in advert</span>}</div>
         <div class="what">
           <p class={`kind k-${x.kind}`}>{x.kind === 'phd' ? 'PhD' : 'Summer'}</p>
@@ -47,11 +47,11 @@ const fmt = (d, opt) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', {
 
   <p class="note">Know an opening that should be here, or have a question? <a href={url('/contact/?about=listing')}>Write to me</a>.</p>
 
-  <h2 class="sec">Plan ahead</h2>
-  <ul class="ahead">{o.ahead.map(x => <li><a href={x.url} target="_blank" rel="noopener">{x.title}, {x.org}</a><span>{x.when}</span></li>)}</ul>
+  <h2 class="sec reveal">Plan ahead</h2>
+  <ul class="ahead reveal">{o.ahead.map(x => <li><a href={x.url} target="_blank" rel="noopener">{x.title}, {x.org}</a><span>{x.when}</span></li>)}</ul>
 
-  <h2 class="sec">More places to look</h2>
-  <ul class="boards">{o.boards.map(x => <li><a class="tag" href={x.url} target="_blank" rel="noopener">{x.name} ↗</a></li>)}</ul>
+  <h2 class="sec reveal">More places to look</h2>
+  <ul class="boards reveal">{o.boards.map(x => <li><a class="tag" href={x.url} target="_blank" rel="noopener">{x.name} ↗</a></li>)}</ul>
 
   <Coffee />
 </div></section>

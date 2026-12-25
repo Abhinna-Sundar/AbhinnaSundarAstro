@@ -58,8 +58,8 @@ const sources = [...new Map(shown.flatMap(s => s.story ? s.story.data.sources : 
       {lead.image && <small>Image: {lead.image.by}</small>}
     </article>
     <div class="side">
-      {side.map(s => (
-        <article class="item">
+      {side.map((s, i) => (
+        <article class="item reveal" style={`transition-delay:${i * 70}ms`}>
           <img src={url(s.image.src)} alt={s.image.alt} />
           <p class="kick">{s.section} <time>{fmt(s.date)}</time></p>
           <h3><a {...link(s)}>{s.title}</a></h3>
@@ -70,8 +70,8 @@ const sources = [...new Map(shown.flatMap(s => s.story ? s.story.data.sources : 
   </div>
 
   <div class="columns">
-    {columns.map(s => (
-      <article class="item">
+    {columns.map((s, i) => (
+      <article class="item reveal" style={`transition-delay:${(i % 4) * 70}ms`}>
         <img src={url(s.image.src)} alt={s.image.alt} loading="lazy" />
         <p class="kick">{s.section} <time>{fmt(s.date)}</time></p>
         <h3><a {...link(s)}>{s.title}</a></h3>
@@ -80,7 +80,7 @@ const sources = [...new Map(shown.flatMap(s => s.story ? s.story.data.sources : 
       </article>))}
   </div>
 
-  {headlines.length > 0 && <section class="heads">
+  {headlines.length > 0 && <section class="heads reveal">
     <h2>More headlines</h2>
     <ul>{headlines.map(s => <li class="item"><p class="kick">{s.section} <time>{fmt(s.date)}</time></p><a {...link(s)}>{s.title}</a></li>)}</ul>
   </section>}

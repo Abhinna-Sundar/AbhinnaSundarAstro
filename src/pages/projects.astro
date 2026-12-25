@@ -13,8 +13,8 @@ const next = projects.business.units.find(u => u.status === 'upcoming');
     <p>{projects.intro}</p>
   </div>
   <div class="grid">
-    {projects.cases.map(c => (
-      <article class="card case">
+    {projects.cases.map((c, i) => (
+      <article class="card case reveal" style={`transition-delay:${(i % 4) * 70}ms`}>
         {c.image && <Pic ref={c.image} />}
         <h3>{c.title}</h3>
         <dl><dt>Problem</dt><dd>{c.problem}</dd><dt>Method</dt><dd>{c.method}</dd><dt>Output</dt><dd>{c.output}</dd></dl>
@@ -23,13 +23,13 @@ const next = projects.business.units.find(u => u.status === 'upcoming');
                : c.todo && <p class="todo">{c.todo}</p>}
       </article>))}
   </div>
-  <h2 class="sec">Toolkit</h2>
+  <h2 class="sec reveal">Toolkit</h2>
   <div class="skills">
-    {projects.toolkit.map(t => <div class="card"><h3>{t.title}</h3><div class="tags">{t.tags.map(x => <span class="tag">{x}</span>)}</div></div>)}
+    {projects.toolkit.map((t, i) => <div class="card reveal" style={`transition-delay:${(i % 4) * 70}ms`}><h3>{t.title}</h3><div class="tags">{t.tags.map(x => <span class="tag">{x}</span>)}</div></div>)}
   </div>
 
-  <h2 class="sec">Business training <span class="eyebrow">{projects.business.school}</span></h2>
-  <div class="biz">
+  <h2 class="sec reveal">Business training <span class="eyebrow">{projects.business.school}</span></h2>
+  <div class="biz reveal">
     <div class="biz-head">
       <div>
         <h3>{projects.business.title}</h3>
