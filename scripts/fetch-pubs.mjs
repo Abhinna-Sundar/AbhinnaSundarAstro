@@ -58,6 +58,14 @@ try {
     };
   });
 
+  // Papers already published, but where ADS/SciX still only has an older
+  // bibcode for (see src/data/manual-published.yaml). Merge them in so they
+  // survive this overwrite; drop one once its real bibcode shows up above.
+  const manual = (yaml.load(fs.readFileSync('src/data/manual-published.yaml', 'utf8')) || [])
+    .filter(m => !papers.some(p => p.bibcode === m.bibcode || p.title === m.title));
+  papers.push(...manual);
+  papers.sort((a, b) => b.year - a.year);
+
   const cites = papers.map(p => p.citations).sort((a, b) => b - a);
   const h = cites.filter((c, i) => c >= i + 1).length;
   const out = {

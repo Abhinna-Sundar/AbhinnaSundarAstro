@@ -1,0 +1,15 @@
+# Papers that are already published but ADS/SciX still only has an older
+# arXiv-only (or otherwise outdated) bibcode for in ads.yaml's exclude list.
+# fetch-pubs.mjs merges these into publications.json on every run, so they
+# survive the weekly automated fetch instead of being overwritten by it.
+# Delete an entry (and its matching line in ads.yaml's exclude list) once
+# the real published bibcode appears in the SciX library.
+- title: "SDSS-V LVM: Mapping of Plasma Temperatures in the Lagoon Nebula Reveals the Origin of Long-standing Chemical Abundance Discrepancies"
+  authors: "Singh, Amrita, … incl. Samantaray, A.S., et al."
+  first: false
+  year: 2026
+  pub: "The Astrophysical Journal, 1013, 239"
+  status: "published"
+  bibcode: "2026ApJ..1013..239S"
+  url: "https://doi.org/10.3847/1538-4357/aebb20"
+  citations: 0
