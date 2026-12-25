@@ -2,7 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import Pic from '../components/Pic.astro';
 import IconLink from '../components/IconLink.astro';
-import { research, pubs, manualPapers, profile, linkify, load } from '../lib/data.js';
+import { research, pubs, manualPapers, profile, linkify, load, img } from '../lib/data.js';
+const breakImg = img('paranal');
 const st = { live: 'st-live', writing: 'st-wr', done: 'st-done' };
 const published = pubs.papers.filter(p => p.status === 'published');
 const other = pubs.papers.filter(p => p.status !== 'published' && p.status !== 'prep' && p.status !== 'forthcoming');
@@ -32,8 +33,8 @@ const topicTags = title => topics.filter(t => hits(t.matches, title));
     <h1>Research</h1>
   </div>
   <div class="topics" id="topics">
-    {topics.map(t => (
-      <article class={`topic card tc-${t.id}`} id={`topic-${t.id}`}>
+    {topics.map((t, i) => (
+      <article class={`topic card tc-${t.id} reveal`} style={`transition-delay:${(i % 4) * 70}ms`} id={`topic-${t.id}`}>
         <button class="topic-head" type="button" aria-expanded="false" aria-controls={`tb-${t.id}`}>
           {t.image && <Pic ref={t.image} />}
           {t.bands && (
@@ -80,6 +81,12 @@ const topicTags = title => topics.filter(t => hits(t.matches, title));
       btn.closest('.topic').classList.toggle('is-open', !open);
     }));
   </script>
+
+  {breakImg?.src && <div class="break reveal">
+    <img src={breakImg.src} alt={breakImg.alt} />
+    <div class="break-text"><h2>Surveying billions of stars to find the rare ones.</h2></div>
+    {breakImg.credit && <span class="break-credit">{breakImg.page ? <a href={breakImg.page} target="_blank" rel="noopener">{breakImg.credit}</a> : breakImg.credit}</span>}
+  </div>}
 
   <h2 class="sec">Publications <span class="eyebrow">refereed · {pubs.citations} citations · h-index {pubs.h_index}</span></h2>
   <div class="iconlinks" style="margin:-4px 0 16px"><IconLink label="All my papers on SciX" href={scix.url} icon="scixplorer.org" /></div>

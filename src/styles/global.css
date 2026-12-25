@@ -89,8 +89,8 @@ h2.sec .eyebrow{font-size:11px}
 .stats>div{padding:16px 18px;border-bottom:1px solid var(--line)}
 .stats>div:nth-child(odd){border-right:1px solid var(--line)}
 .stats>div:nth-child(3),.stats>div:nth-child(4){border-bottom:0}
-.stats .n{font:600 28px var(--f-display);font-variant-numeric:tabular-nums}
-.stats .l{color:var(--muted);font-size:13px}
+.stats .n{font:800 clamp(32px,5vw,56px) var(--f-display);font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1.1;background:linear-gradient(135deg,var(--ha),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats .l{color:var(--muted);font-size:13px;margin-top:2px}
 .stats-src{grid-column:1/-1;font:400 11px var(--f-mono);color:var(--muted);padding:8px 18px!important;border-top:1px solid var(--line);border-right:0!important}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
@@ -177,13 +177,37 @@ footer a{color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* ---- additions for the full site ---- */
-.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:56px 24px}
+.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:56px 24px}
 @media (max-width:860px){.hero{grid-template-columns:1fr;gap:28px;padding-block:32px 8px}.hero .portrait{order:-1;max-width:260px}}
 .hero h1{font-size:clamp(36px,5.6vw,64px);letter-spacing:-.02em}
 .hero .roles{font:500 clamp(20px,2.6vw,28px)/1.3 var(--f-display);margin-top:14px;color:var(--muted)}
-.hero .roles span{color:var(--ha)}
+.hero .roles span{display:inline-block;color:var(--ha);transition:opacity .35s ease,transform .35s ease}
+.hero .roles span.sw{opacity:0;transform:translateY(8px)}
 .hero .roles .caret{display:inline-block;width:2px;height:1em;background:var(--ha);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
+
+/* full-bleed, low-opacity astro photo behind the hero, fading into the page background */
+.hero-bg{position:absolute;top:-24px;left:50%;width:100vw;height:calc(100% + 24px);transform:translateX(-50%);z-index:-1;overflow:hidden;pointer-events:none}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.16;filter:saturate(1.15)}
+:root[data-theme="dark"] .hero-bg img{opacity:.3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero-bg img{opacity:.3}}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,var(--bg) 8%,transparent 42%,transparent 70%,var(--bg) 100%),linear-gradient(180deg,transparent 55%,var(--bg) 96%)}
+
+/* scroll-triggered reveal: fades/slides an element in once it enters the viewport */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* full-bleed image break with overlay text, used as a section divider */
+.break{position:relative;width:100vw;left:50%;transform:translateX(-50%);aspect-ratio:21/9;overflow:hidden;margin:52px 0}
+.break.reveal{transform:translateX(-50%) translateY(22px)}
+.break.reveal.in{transform:translateX(-50%)}
+.break img{width:100%;height:100%;object-fit:cover;display:block}
+.break::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,9,18,.1),rgba(6,9,18,.6) 85%)}
+.break-text{position:absolute;inset:0;z-index:1;display:flex;align-items:flex-end;padding:20px max(16px,calc(50vw - 560px + 16px)) 32px}
+.break-text h2{color:#fff;font:700 clamp(24px,4.2vw,48px)/1.15 var(--f-display);max-width:17ch;text-wrap:balance;letter-spacing:-.01em}
+.break-credit{position:absolute;right:12px;bottom:10px;z-index:1;font:400 10.5px var(--f-mono);color:rgba(255,255,255,.75)}
+.break-credit a{color:inherit}
+@media (max-width:560px){.break{aspect-ratio:4/5}.break-text{align-items:flex-end;padding-bottom:24px}}
 .portrait{position:relative;justify-self:center;width:100%;max-width:380px;aspect-ratio:1}
 .portrait .ring{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 200deg,var(--ha),var(--bstar),var(--gold),var(--ha));filter:blur(.3px);opacity:.85;animation:spin 40s linear infinite}
 .portrait img,.portrait .ph{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:cover;border:6px solid var(--bg);background:var(--surface-2)}

@@ -3,9 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import Sky from '../components/Sky.astro';
 import IconLink from '../components/IconLink.astro';
 import Pic from '../components/Pic.astro';
-import { profile, pubs, research, url, linkify } from '../lib/data.js';
+import { profile, pubs, research, url, linkify, img } from '../lib/data.js';
 import fs from 'node:fs';
 const hasPhoto = fs.existsSync('public' + profile.photo);
+const heroBg = img('clouds-vlt');
 const orgs = [
   { label: 'Hector Fellow Academy', url: 'https://hector-fellow-academy.de/', icon: 'hector-fellow-academy.de' },
   { label: 'Hector School, KIT', url: 'https://www.hectorschool.kit.edu/', icon: 'hectorschool.kit.edu' },
@@ -22,6 +23,7 @@ const stats = [
   {profile.quote && <blockquote class="quote quote-top"><q>{profile.quote}</q><cite>— {profile.quote_source}</cite></blockquote>}
 
   <section class="hero">
+    {heroBg?.src && <div class="hero-bg" aria-hidden="true"><img src={heroBg.src} alt="" /></div>}
     <div>
       <p class="eyebrow" set:html={linkify(profile.position)} />
       <h1 style="margin-top:12px">Hi, I'm {profile.short_name}.</h1>
@@ -44,25 +46,28 @@ const stats = [
   <h2 class="sec">The sky over {profile.location.name} <span class="eyebrow">live</span></h2>
   <Sky />
 
-  <div class="stats" style="margin-top:28px">
+  <div class="stats reveal" style="margin-top:28px">
     {stats.map(s => <div><div class="n">{s.n}</div><div class="l">{s.l}</div></div>)}
     <div class="stats-src">Papers and citations: {pubs.source}, updated {pubs.updated}</div>
   </div>
 
   <h2 class="sec">What I bring to a data team</h2>
   <div class="grid grid4">
-    <div class="card"><Pic ref="gaia" /><h3>Large-scale data</h3><p set:html={linkify('Querying, cross-matching and cleaning heterogeneous catalogues and spectra from SDSS-V (BOSS, APOGEE, LVM), 4MOST, Gaia and VST-STEP.')} /><div class="tags"><span class="tag">SQL</span><span class="tag">ADQL</span><span class="tag">pandas</span><span class="tag">astropy</span></div></div>
-    <div class="card"><Pic ref="/images/figures/inference.svg" /><h3>Inference &amp; optimisation</h3><p>Fitting physical models to noisy data with genetic algorithms and MCMC, and reporting parameters with honest uncertainties.</p><div class="tags"><span class="tag">MCMC</span><span class="tag">GA</span><span class="tag">scipy</span></div></div>
-    <div class="card"><Pic ref="/images/figures/neuralnet.svg" /><h3>Machine learning</h3><p>Neural-network emulators for spectral fitting, and classification with scikit-learn.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">NN emulators</span></div></div>
-    <div class="card"><Pic ref="/images/figures/talk.svg" /><h3>Communication &amp; business</h3><p set:html={linkify('30+ talks and seminars, mentoring of MSc students, and business training at the Hector Technology Business School (KIT) as a Hector Fellow Academy Young Scientist.')} />
+    <div class="card reveal" style="transition-delay:0ms"><Pic ref="gaia" /><h3>Large-scale data</h3><p set:html={linkify('Querying, cross-matching and cleaning heterogeneous catalogues and spectra from SDSS-V (BOSS, APOGEE, LVM), 4MOST, Gaia and VST-STEP.')} /><div class="tags"><span class="tag">SQL</span><span class="tag">ADQL</span><span class="tag">pandas</span><span class="tag">astropy</span></div></div>
+    <div class="card reveal" style="transition-delay:70ms"><Pic ref="/images/figures/inference.svg" /><h3>Inference &amp; optimisation</h3><p>Fitting physical models to noisy data with genetic algorithms and MCMC, and reporting parameters with honest uncertainties.</p><div class="tags"><span class="tag">MCMC</span><span class="tag">GA</span><span class="tag">scipy</span></div></div>
+    <div class="card reveal" style="transition-delay:140ms"><Pic ref="/images/figures/neuralnet.svg" /><h3>Machine learning</h3><p>Neural-network emulators for spectral fitting, and classification with scikit-learn.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">NN emulators</span></div></div>
+    <div class="card reveal" style="transition-delay:210ms"><Pic ref="/images/figures/talk.svg" /><h3>Communication &amp; business</h3><p set:html={linkify('30+ talks and seminars, mentoring of MSc students, and business training at the Hector Technology Business School (KIT) as a Hector Fellow Academy Young Scientist.')} />
       <div class="orgs">{orgs.map(o => <IconLink label={o.label} href={o.url} icon={o.icon} />)}</div></div>
   </div>
 
   <h2 class="sec">Research in one picture</h2>
-  <a href={url('/research/')} style="text-decoration:none"><Pic ref={research.hero_image} class="banner" /></a>
+  <a href={url('/research/')} class="reveal" style="text-decoration:none"><Pic ref={research.hero_image} class="banner" /></a>
 </div>
 <script define:vars={{ roles: profile.roles }}>
 const el=document.getElementById('role'); let i=0;
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(()=>{i=(i+1)%roles.length; el.textContent=roles[i];},2200);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(()=>{
+  el.classList.add('sw');
+  setTimeout(()=>{ i=(i+1)%roles.length; el.textContent=roles[i]; el.classList.remove('sw'); },350);
+},2200);
 </script>
 </Layout>
