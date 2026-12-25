@@ -6,17 +6,6 @@
  "refereed": 6,
  "papers": [
   {
-   "title": "SDSS-V LVM: Mapping of Plasma Temperatures in the Lagoon Nebula Reveals the Origin of Long-standing Chemical Abundance Discrepancies",
-   "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
-   "first": false,
-   "year": 2026,
-   "pub": "The Astrophysical Journal, 1013, 239",
-   "status": "published",
-   "bibcode": "2026ApJ..1013..239S",
-   "url": "https://doi.org/10.3847/1538-4357/aebb20",
-   "citations": 0
-  },
-  {
    "title": "Untangling binary star systems with single-epoch APOGEE spectra",
    "authors": "Seeburger, Rhys, … incl. Samantaray, A.S., et al.",
    "first": false,
@@ -80,6 +69,17 @@
    "status": "preprint",
    "bibcode": "2026arXiv260329033S",
    "url": "https://scixplorer.org/abs/2026arXiv260329033S/abstract",
+   "citations": 0
+  },
+  {
+   "title": "SDSS-V LVM: Mapping of Plasma Temperatures in the Lagoon Nebula Reveals the Origin of Long-standing Chemical Abundance Discrepancies",
+   "authors": "Singh, Amrita, … incl. Samantaray, A.S., et al.",
+   "first": false,
+   "year": 2026,
+   "pub": "The Astrophysical Journal, 1013, 239",
+   "status": "published",
+   "bibcode": "2026ApJ..1013..239S",
+   "url": "https://doi.org/10.3847/1538-4357/aebb20",
    "citations": 0
   },
   {
