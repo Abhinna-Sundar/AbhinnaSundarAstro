@@ -1,6 +1,16 @@
 [
  {
   "image": null,
+  "id": "nasa-second-nasa-balloon-ready-for-antarctica-flight",
+  "title": "Second NASA Balloon Ready for Antarctica Flight",
+  "date": "2026-12-29T21:17:46.000Z",
+  "source": "NASA",
+  "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/",
+  "text": "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an anticipated multiday flight from the South Pole. It is part of the agency’s 2026-2027 Long-Duration Balloon campaign. The ADAPT mission is designed to test new detectors for studying our high-energy universe with future space-based observatories. The…",
+  "licence": null
+ },
+ {
+  "image": null,
   "id": "esa-hubble-heic2615",
   "title": "Hubble spots host star stripping planet’s atmosphere",
   "date": "2026-12-24T10:00:00.000Z",
@@ -383,24 +393,6 @@
   "source": "ESO",
   "url": "https://www.eso.org/public/news/eso2613/",
   "text": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
-  "licence": {
-   "name": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  }
- },
- {
-  "image": {
-   "src": "/images/remote/news/noirlab2625a.jpg",
-   "from": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2625a.jpg",
-   "page": "https://noirlab.edu/public/images/noirlab2625a/",
-   "credit": "NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)"
-  },
-  "id": "noirlab-noirlab2625",
-  "title": "Seagull Nebula Through the Eyes of NSF–DOE Vera C. Rubin Observatory Commissioning Camera",
-  "date": "2026-10-22T16:00:00.000Z",
-  "source": "NOIRLab",
-  "url": "https://noirlab.edu/public/news/noirlab2625/",
-  "text": "Two years ago this month, NSF–DOE Vera C. Rubin Observatory’s engineering test camera, named the LSST Commissioning Camera (ComCam), began capturing images of the sky to prepare for the revolutionary Legacy Survey of Space and Time, which began earlier this year. This image featuring the head of the Seagull Nebula was one of many ComCam images that led to the success of Rubin First Look and helped to document the observatory’s excellent performance.",
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/"
