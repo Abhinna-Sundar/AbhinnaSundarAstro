@@ -1,14 +1,5 @@
 [
  {
-  "id": "inspire-3204632",
-  "title": "Expression of interest for PhD opportunity",
-  "org": "INFN, Turin / U. Turin",
-  "place": "Europe",
-  "deadline": "2026-12-31",
-  "url": "https://inspirehep.net/jobs/3204632",
-  "source": "INSPIRE"
- },
- {
   "id": "eas-2246",
   "title": "PhD position Institute of Astrophysics – FORTH",
   "org": "",
@@ -295,6 +286,15 @@
   "place": "Europe",
   "deadline": "2027-04-11",
   "url": "https://inspirehep.net/jobs/3245555",
+  "source": "INSPIRE"
+ },
+ {
+  "id": "inspire-3249265",
+  "title": "PhD Positions in Cosmology, Astrophysics, and Particle Physics",
+  "org": "GTIIT, Shantou",
+  "place": "Asia",
+  "deadline": "2027-05-01",
+  "url": "https://inspirehep.net/jobs/3249265",
   "source": "INSPIRE"
  }
 ]
